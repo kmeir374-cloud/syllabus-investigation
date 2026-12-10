@@ -11,9 +11,9 @@ layout: default
       {% if page_icon %}<img class="section-icon" src="{{ page_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
       {{ page.title }}
     </h1>
+    <p class="article-section-label">תחום: {% if page.section %}{{ page.section }}{% elsif page.institution %}מוסדות{% endif %}</p>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
-      {% if page.section %} · {{ page.section }}{% endif %}
       {% if page.institution %} · {{ page.institution }}{% endif %}
     </p>
   </header>
