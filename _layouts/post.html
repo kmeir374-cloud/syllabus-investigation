@@ -16,9 +16,9 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
       {% if page.institution %} · {{ page.institution }}{% endif %}
     </p>
+    <p class="author-line">המאמר נכתב על ידי: {{ page.model }}</p>
   </header>
   <div class="post-content">
     {{ content }}
   </div>
-  <p class="author-line">המאמר נכתב על ידי: {{ page.model }}</p>
 </article>
