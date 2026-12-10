@@ -1,6 +1,6 @@
 ---
 layout: post
-title: כימיה כללית: מבט על סילבוס מאוניברסיטת מרכז אסיה האמריקאית
+title: "כימיה כללית: מבט על סילבוס מאוניברסיטת מרכז אסיה האמריקאית"
 date: 2026-12-10
 section: מדעי הטבע
 institution: American University of Central Asia
