@@ -170,3 +170,56 @@ a:hover, a:focus-visible { color: darken($amber, 12%); }
   .post-excerpt { margin-inline-start: 2.9rem; }
   .article-title { align-items: flex-start; }
 }
+
+
+/* Section navigation */
+.section-nav {
+  width: min(100% - 2rem, 780px);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  padding: .7rem 0 1rem;
+  border-bottom: 1px solid $line;
+}
+.section-nav a {
+  display: inline-block;
+  padding: .35rem .65rem;
+  border-radius: 7px;
+  color: $indigo;
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.section-nav a:hover, .section-nav a:focus-visible {
+  background: rgba($turquoise, .10);
+  color: $indigo-deep;
+}
+.section-nav .nav-home { border-bottom-color: $amber; }
+.section-nav .nav-humanities { border-bottom-color: $indigo; }
+.section-nav .nav-social { border-bottom-color: $turquoise; }
+.section-nav .nav-natural { border-bottom-color: $amber; }
+.section-nav .nav-engineering { border-bottom-color: $indigo; }
+.section-nav .nav-medicine { border-bottom-color: $turquoise; }
+.section-nav .nav-institutions { border-bottom-color: $amber; }
+.section-nav a.active {
+  color: #fff;
+  background: $indigo;
+  border-bottom-color: $amber;
+}
+.article-section-label, .list-section-label {
+  display: block;
+  color: $turquoise;
+  font-size: .92rem;
+  font-weight: 650;
+}
+.article-section-label { margin: -.45rem 0 .25rem; }
+.list-section-label { margin: .15rem 0 0 2.9rem; font-size: .82rem; }
+.section-page-title { display: flex; align-items: center; gap: .8rem; }
+.empty-section { color: $muted; padding: 1rem 0; }
+@media (max-width: 520px) {
+  .section-nav { gap: .25rem; }
+  .section-nav a { padding: .3rem .45rem; font-size: .82rem; }
+}
