@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "השומרים של רשת החשמל: הגנה מתקדמת על מערכות הספק"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: הנדסה וטכנולוגיה
 institution: International University of Sarajevo
 model: Gemini

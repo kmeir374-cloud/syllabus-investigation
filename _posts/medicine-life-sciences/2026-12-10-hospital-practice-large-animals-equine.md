@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "בבית החולים של הסוסים: רפואה וטרינרית של סוסים באוניברסיטת בואנוס איירס"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: רפואה ומדעי החיים
 institution: Universidad de Buenos Aires
 model: Claude

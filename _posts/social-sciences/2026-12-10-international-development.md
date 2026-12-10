@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "פיתוח בינלאומי: איך מדינות מתפתחות ומה מניע את השינוי"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: מדעי החברה
 institution: Université Abou Bekr Belkaid, Tlemcen
 model: ChatGPT

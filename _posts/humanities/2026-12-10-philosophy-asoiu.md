@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "סילבוס פילוסופיה — אוניברסיטת אזרבייג'ן לנפט ולתעשייה"
-date: 2026-12-10
+date: 2026-12-10 14:00:00 +0200
 section: "מדעי הרוח"
 institution: "Azerbaijan State University of Oil and Industry"
 model: ChatGPT

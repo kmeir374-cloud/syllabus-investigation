@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ההיסטוריה של גואטמלה: סילבוס מאוניברסיטת סן קרלוס"
-date: 2026-12-10
+date: 2026-12-10 16:00:00 +0200
 section: מדעי הרוח
 institution: Universidad de San Carlos de Guatemala
 model: ChatGPT

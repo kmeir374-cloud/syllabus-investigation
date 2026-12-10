@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ארכיטקטורות מחשוב אינטרנטי: מבט על סילבוס SENG365 באוניברסיטת קנטרברי"
-date: 2026-12-10
+date: 2026-12-10 16:00:00 +0200
 section: הנדסה וטכנולוגיה
 institution: University of Canterbury
 model: Claude

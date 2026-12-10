@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "סטטיסטיקה — איך לומדים להקשיב לנתונים ולקבל החלטות בעולם העסקים"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: מדעי הטבע
 institution: Epoka University
 model: Grok

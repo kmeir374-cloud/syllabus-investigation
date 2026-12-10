@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "יוון העתיקה: איך נולדה הפוליס ומדוע היא עדיין מדברת אלינו"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: מדעי הרוח
 institution: Universidade de Brasília
 model: DeepSeek

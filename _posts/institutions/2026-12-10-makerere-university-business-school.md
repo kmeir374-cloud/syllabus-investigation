@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Makerere University Business School: בית הספר לעסקים שמכשיר את העתיד של אוגנדה"
-date: 2026-12-10
+date: 2026-12-10 22:00:00 +0200
 section: מוסדות
 institution: Makerere University Business School
 model: ChatGPT
