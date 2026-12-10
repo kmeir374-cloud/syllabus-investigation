@@ -12,3 +12,5 @@ plugins:
 permalink: /:year/:month/:day/:title/
 excerpt_separator: "<!--more-->"
 markdown: kramdown
+
+# Section navigation and archive pages are published from main.
