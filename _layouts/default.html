@@ -14,6 +14,15 @@
       <img class="site-logo" src="{{ '/assets/images/logo.jpg' | relative_url }}" alt="חקירת הסילבוסים">
     </a>
   </header>
+  <nav class="section-nav" aria-label="ניווט ראשי">
+    <a class="nav-home{% if page.url == '/' %} active{% endif %}" href="{{ '/' | relative_url }}">בית</a>
+    <a class="nav-humanities{% if page.section == 'מדעי הרוח' %} active{% endif %}" href="{{ '/humanities/' | relative_url }}">מדעי הרוח</a>
+    <a class="nav-social{% if page.section == 'מדעי החברה' %} active{% endif %}" href="{{ '/social-sciences/' | relative_url }}">מדעי החברה</a>
+    <a class="nav-natural{% if page.section == 'מדעי הטבע' %} active{% endif %}" href="{{ '/natural-sciences/' | relative_url }}">מדעי הטבע</a>
+    <a class="nav-engineering{% if page.section == 'הנדסה וטכנולוגיה' %} active{% endif %}" href="{{ '/engineering-technology/' | relative_url }}">הנדסה וטכנולוגיה</a>
+    <a class="nav-medicine{% if page.section == 'רפואה ומדעי החיים' %} active{% endif %}" href="{{ '/medicine-life-sciences/' | relative_url }}">רפואה ומדעי החיים</a>
+    <a class="nav-institutions{% if page.section == 'מוסדות' %} active{% endif %}" href="{{ '/institutions/' | relative_url }}">מוסדות</a>
+  </nav>
   <main>
     {{ content }}
   </main>
