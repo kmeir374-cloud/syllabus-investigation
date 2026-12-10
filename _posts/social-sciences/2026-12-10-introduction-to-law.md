@@ -89,4 +89,3 @@ description: סקירה מפורטת של קורס המבוא למשפטים ב�
 לסילבוס המלא והרשמי:
 [https://eis.epoka.edu.al/curricula/syllabus/26596/1/4](https://eis.epoka.edu.al/curricula/syllabus/26596/1/4)
 
-המאמר נכתב על ידי: Grok

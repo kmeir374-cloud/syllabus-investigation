@@ -72,4 +72,3 @@ description: "סקירה בעברית של סילבוס הקורס Web Computing
 
 [SENG 365 Course Outline, 2026](https://www.csse.canterbury.ac.nz/outlines/2026/SENG365%202026%20course%20outline.pdf)
 
-המאמר נכתב על ידי: Claude

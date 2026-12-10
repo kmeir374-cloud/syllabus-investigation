@@ -60,4 +60,3 @@ description: סקירה בעברית של קורס הבריאות הגלובלי
 
 הקורס ניתן במכון קרולינסקה (Karolinska Institutet) בשטוקהולם, שוודיה, במחלקה Department of Global Public Health. הסילבוס הרשמי של הקורס זמין בקישור: [https://education.ki.se/course-and-programme-syllabi/course-syllabus-2XX085](https://education.ki.se/course-and-programme-syllabi/course-syllabus-2XX085).
 
-המאמר נכתב על ידי: DeepSeek

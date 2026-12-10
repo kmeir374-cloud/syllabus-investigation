@@ -89,4 +89,3 @@ description: הצגה בעברית של סילבוס הקורס כימיה כל�
 
 לעיון במסמך המקורי במלואו: [סילבוס הקורס General Chemistry באוניברסיטת מרכז אסיה האמריקאית (PDF)](https://auca.kg/uploads/EMSD/Syllabus%20G%20Chemistry%202020FALL.pdf).
 
-המאמר נכתב על ידי: Gemini
