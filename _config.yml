@@ -1,0 +1,14 @@
+title: "חקירת הסילבוסים"
+description: "חקירת מאגר הסילבוסים העולמי"
+lang: he
+locale: he_IL
+timezone: Asia/Jerusalem
+url: https://kmeir374-cloud.github.io
+baseurl: /syllabus-investigation
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+permalink: /:year/:month/:day/:title/
+excerpt_separator: "<!--more-->"
+markdown: kramdown
