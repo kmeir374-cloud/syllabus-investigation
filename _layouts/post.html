@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article>
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+      {% if page.section %} · {{ page.section }}{% endif %}
+      {% if page.institution %} · {{ page.institution }}{% endif %}
+    </p>
+  </header>
+  <div class="post-content">
+    {{ content }}
+  </div>
+  <p class="author-line">המאמר נכתב על ידי: {{ page.model }}</p>
+</article>
