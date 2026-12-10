@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<h1>{{ site.title }}</h1>
+<p>{{ site.description }}</p>
+
+{% assign recent_posts = site.posts | limit: 4 %}
+{% if recent_posts.size > 0 %}
+<section>
+  <h2>מאמרים אחרונים</h2>
+  <ul class="post-list">
+    {% for post in recent_posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="post-excerpt">— {{ post.excerpt | strip_html | strip | truncate: 180 }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% assign sections = "מדעי הרוח|מדעי החברה|מדעי הטבע|הנדסה וטכנולוגיה|רפואה ומדעי החיים" | split: "|" %}
+{% assign has_section_posts = false %}
+{% for section_name in sections %}
+  {% assign section_posts = site.posts | where: "section", section_name %}
+  {% if section_posts.size > 0 %}
+    {% assign has_section_posts = true %}
+  {% endif %}
+{% endfor %}
+{% if has_section_posts %}
+<section>
+  <h2>לפי תחום</h2>
+  {% for section_name in sections %}
+    {% assign section_posts = site.posts | where: "section", section_name %}
+    {% assign latest_section_post = section_posts | first %}
+    {% if latest_section_post %}
+    <div>
+      <h3>{{ section_name }}</h3>
+      <p><a href="{{ latest_section_post.url | relative_url }}">{{ latest_section_post.title }}</a></p>
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
+{% endif %}
+
+{% assign institution_posts = site.posts | where_exp: "post", "post.institution" %}
+{% if institution_posts.size > 0 %}
+<section>
+  <h2>מוסדות אקדמיים</h2>
+  <ul class="institution-list">
+    {% for post in institution_posts %}
+    <li><span>{{ post.institution }}</span> — <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
