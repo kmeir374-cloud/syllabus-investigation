@@ -14,3 +14,5 @@ excerpt_separator: "<!--more-->"
 markdown: kramdown
 
 # Section navigation and archive pages are published from main.
+
+# Re-trigger Pages after the previous deployment remained pending.
