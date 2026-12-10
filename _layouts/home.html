@@ -10,9 +10,16 @@ layout: default
   <h2>מאמרים אחרונים</h2>
   <ul class="post-list">
     {% for post in recent_posts %}
+      {% assign post_icon = site.data.section_icons[post.section] %}
+      {% if post.institution and post_icon == nil %}
+        {% assign post_icon = site.data.section_icons["מוסדות"] %}
+      {% endif %}
     <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <span class="post-excerpt">— {{ post.excerpt | strip_html | strip | truncate: 180 }}</span>
+      <div class="heading-with-icon">
+        {% if post_icon %}<img class="section-icon" src="{{ post_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
+        <a class="post-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </div>
+      <span class="post-excerpt">{{ post.excerpt | strip_html | strip | truncate: 180 }}</span>
     </li>
     {% endfor %}
   </ul>
@@ -33,10 +40,18 @@ layout: default
   {% for section_name in sections %}
     {% assign section_posts = site.posts | where: "section", section_name %}
     {% assign latest_section_post = section_posts | first %}
+    {% assign section_icon = site.data.section_icons[section_name] %}
     {% if latest_section_post %}
-    <div>
-      <h3>{{ section_name }}</h3>
-      <p><a href="{{ latest_section_post.url | relative_url }}">{{ latest_section_post.title }}</a></p>
+    <div class="section-group">
+      <h3 class="heading-with-icon section-heading">
+        {% if section_icon %}<img class="section-icon" src="{{ section_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
+        {{ section_name }}
+      </h3>
+      {% assign post_icon = site.data.section_icons[latest_section_post.section] %}
+      <p class="heading-with-icon section-latest-post">
+        {% if post_icon %}<img class="section-icon" src="{{ post_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
+        <a href="{{ latest_section_post.url | relative_url }}">{{ latest_section_post.title }}</a>
+      </p>
     </div>
     {% endif %}
   {% endfor %}
@@ -49,7 +64,12 @@ layout: default
   <h2>מוסדות אקדמיים</h2>
   <ul class="institution-list">
     {% for post in institution_posts %}
-    <li><span>{{ post.institution }}</span> — <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    <li>
+      <div class="heading-with-icon">
+        <img class="section-icon" src="{{ site.data.section_icons['מוסדות'] | relative_url }}" alt="" width="36" height="36">
+        <span>{{ post.institution }}</span> — <a class="post-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </div>
+    </li>
     {% endfor %}
   </ul>
 </section>

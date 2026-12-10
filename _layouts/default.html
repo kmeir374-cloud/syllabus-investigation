@@ -4,42 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   {% seo %}
-  <style>
-    :root { color-scheme: light; }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #fff;
-      color: #222;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-size: 1rem;
-      line-height: 1.8;
-    }
-    .site-header, main, .site-footer {
-      width: min(100% - 2rem, 780px);
-      margin-inline: auto;
-    }
-    .site-header { padding: 1.5rem 0; border-bottom: 1px solid #eee; }
-    .site-title { color: inherit; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
-    main { min-height: 70vh; padding: 2.5rem 0 4rem; }
-    .site-footer { padding: 1.25rem 0 2rem; border-top: 1px solid #eee; color: #777; font-size: .9rem; }
-    h1, h2, h3 { line-height: 1.35; }
-    h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin-top: 0; }
-    h2 { margin-top: 2.5rem; font-size: 1.35rem; }
-    h3 { font-size: 1.05rem; }
-    a { color: #245c86; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-    .post-meta, .post-date { color: #777; font-size: .9rem; }
-    .post-list, .institution-list { list-style: none; margin: 0; padding: 0; }
-    .post-list li, .institution-list li { padding: .75rem 0; border-bottom: 1px solid #f0f0f0; }
-    .post-excerpt { color: #555; margin-inline-start: .35rem; }
-    .post-content { margin-top: 2rem; }
-    .author-line { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #eee; }
-  </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="site-logo-link" href="{{ '/' | relative_url }}" aria-label="חקירת הסילבוסים">
+      <img class="site-logo" src="{{ '/assets/images/logo.jpg' | relative_url }}" alt="חקירת הסילבוסים">
+    </a>
   </header>
   <main>
     {{ content }}
