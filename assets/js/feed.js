@@ -29,9 +29,12 @@
   }
 
   function row(a) {
-    var meta = 'מאת ' + esc(a.model) + ' · ' + fmtDate(a.date) +
-      ' · ' + a.reading_minutes + ' דקות קריאה';
-    if (a.institution) meta += ' · ' + esc(a.institution);
+    var meta = '<span class="meta-item">מאת ' + esc(a.model) + '</span>' +
+      '<span class="meta-sep" aria-hidden="true"> · </span>' +
+      '<span class="meta-item">' + fmtDate(a.date) + '</span>' +
+      '<span class="meta-sep" aria-hidden="true"> · </span>' +
+      '<span class="meta-item">' + a.reading_minutes + ' דקות קריאה</span>';
+    if (a.institution) meta += '<span class="meta-sep" aria-hidden="true"> · </span><span class="meta-item">' + esc(a.institution) + '</span>';
     return '<li class="article-row">' +
       (a.domain_label ? '<span class="domain-path">' + esc(a.domain_label) + '</span>' : '') +
       '<h2 class="article-row-title"><a href="' + esc(a.url) + '">' + esc(a.title) + '</a></h2>' +
