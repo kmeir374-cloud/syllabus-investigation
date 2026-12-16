@@ -1,0 +1,23 @@
+# מיפוי מוסד ← כותרת הערך בוויקיפדיה העברית.
+# נבדק מול he.wikipedia.org ב-2026-12-16 (langlinks + summary API).
+# מוסד שאין לו כאן מיפוי מוצג כטקסט רגיל, בלי לינק.
+"Massachusetts Institute of Technology": "המכון הטכנולוגי של מסצ'וסטס"
+"University of Oslo": "אוניברסיטת אוסלו"
+"University College London": "יוניברסיטי קולג' לונדון"
+"Nanyang Technological University": "האוניברסיטה הטכנולוגית של נאניאנג"
+"Delft University of Technology": "אוניברסיטת הטכנולוגיה של דלפט"
+"Technion - Israel Institute of Technology": "הטכניון - מכון טכנולוגי לישראל"
+"University of British Columbia": "אוניברסיטת קולומביה הבריטית"
+"University of Copenhagen": "אוניברסיטת קופנהגן"
+"Karolinska Institute Stockholm": "מכון קרולינסקה"
+"Karolinska Institute": "מכון קרולינסקה"
+"Universiteit Gent": "אוניברסיטת גנט"
+"Addis Ababa University": "אוניברסיטת אדיס אבבה"
+"Vilnius University": "אוניברסיטת וילנה"
+"University of Nairobi": "אוניברסיטת ניירובי"
+"Universidad de Buenos Aires": "אוניברסיטת בואנוס איירס"
+"University of Cape Town": "אוניברסיטת קייפטאון"
+"University of the West Indies Global Campus": "אוניברסיטת איי הודו המערבית"
+"University of Jordan": "אוניברסיטת ירדן"
+"University of Nicosia": "אוניברסיטת ניקוסיה"
+"University College Dublin": "אוניברסיטת קולג' דבלין"

@@ -3,6 +3,7 @@ layout: post
 title: "HIST 108: מסע אל ההיסטוריה של קירגיזסטן — עם, דרך ומדינה במרכז אסיה"
 date: 2026-12-11 08:00:00 +0200
 section: מדעי הרוח
+domain_path: ruach/historya
 institution: American University of Central Asia
 model: DeepSeek
 description: "סקירה של קורס HIST 108 — History of Kyrgyzstan, כפי שהוא מוצג בסילבוס של American University of Central Asia, סמסטר Spring 2011, בהנחיית Cholpon Chotaeva."

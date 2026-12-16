@@ -3,6 +3,7 @@ layout: post
 title: "לקרוא את סלעי כדור הארץ: מסע אל הסטרטיגרפיה והגאולוגיה ההיסטורית"
 date: 2026-12-10 23:30:00 +0200
 section: מדעי הטבע
+domain_path: teva/madaei-kadur-haaretz/geologya
 institution: University of Jordan
 model: Gemini
 description: "מבוא מקיף לתחום הסטרטיגרפיה והגאולוגיה ההיסטורית דרך סילבוס הקורס באוניברסיטת ירדן — מעקרונות השכבות והמאובנים ועד תולדות כדור הארץ וירדן."

@@ -1,0 +1,911 @@
+# עץ התחומים האקדמיים — מקור: academic.knowledge_domains
+# slug לטיני לכל צומת; short = שם קצר לתצוגה (תחומי-על בלבד).
+top:
+  - id: "ff9e5cd0-b5f4-5dbf-871a-a6a1a8b86bd2"
+    slug: formalim
+    name: "מדעים פורמליים וחישוביים"
+    short: "פורמלים"
+    children:
+      - id: "9ee92024-920b-523b-b8b1-8301713ad3a3"
+        slug: matematika
+        name: "מתמטיקה"
+        children:
+          - id: "2963becb-316b-54ef-af36-ce841d784a54"
+            slug: mtmtykh-thvrh
+            name: "מתמטיקה טהורה"
+          - id: "6c002401-2095-5266-a5e1-7b91fb04d8c1"
+            slug: mtmtykh-shymvshyt
+            name: "מתמטיקה שימושית"
+          - id: "77c758be-e618-5c77-8a61-9975097b730a"
+            slug: mtmtykh-dyskrtyt
+            name: "מתמטיקה דיסקרטית"
+      - id: "aad1ea94-893f-504a-bedc-90fb831bff93"
+        slug: statistika-ve-histabrut
+        name: "סטטיסטיקה והסתברות"
+        children:
+          - id: "fe3d34e0-e044-5025-8f93-f4920c53efb7"
+            slug: tvrt-hhstbrvt
+            name: "תורת ההסתברות"
+          - id: "1dfd783c-9a2d-5521-99fe-c056340d3955"
+            slug: sttystykh-mtmtyt
+            name: "סטטיסטיקה מתמטית"
+          - id: "0b376717-d44c-5c03-ab09-bbfa26967aee"
+            slug: byvsttystykh
+            name: "ביוסטטיסטיקה"
+      - id: "b9289ea0-0424-5113-a8e9-85d6fa630491"
+        slug: aktvaryh-vmday-hsykvn
+        name: "אקטואריה ומדעי הסיכון"
+      - id: "676c44af-ffba-565e-bf7c-3f01fc31a391"
+        slug: lvgykh-vysvdvt-hmtmtykh
+        name: "לוגיקה ויסודות המתמטיקה"
+      - id: "9987092b-a7fe-500a-829b-6f07def02dcc"
+        slug: mday-hntvnym
+        name: "מדעי הנתונים"
+      - id: "eb5b9306-144b-5afb-acd3-8659c330589a"
+        slug: bynh-mlakvtyt
+        name: "בינה מלאכותית"
+      - id: "59058ea0-3bdc-5f38-b459-8ba194409d0e"
+        slug: kryptvgrpyh
+        name: "קריפטוגרפיה"
+      - id: "c2f28037-2c91-577a-a6ea-86433e633e48"
+        slug: tvrt-hmshkhkym-vtvrt-hhkhltvt
+        name: "תורת המשחקים ותורת ההחלטות"
+      - id: "68c1d5e3-7de1-57ac-a54c-1bc51c0439c6"
+        slug: tvrt-hmyda
+        name: "תורת המידע"
+      - id: "3d942541-e9a1-51db-8832-814564d03246"
+        slug: mday-hkhyshvb-vhsymvltzyh
+        name: "מדעי החישוב והסימולציה"
+      - id: "049b7aa3-4446-5039-92f3-25177af231a8"
+        slug: mday-hmkhshb
+        name: "מדעי המחשב"
+        children:
+          - id: "dec6d73c-5fe7-5fda-8d1c-efaa9a879428"
+            slug: mday-hmkhshb-htavrtyym
+            name: "מדעי המחשב התאורטיים"
+          - id: "a1dfc12b-1aae-5078-91cd-25c4141d3aad"
+            slug: algvrytmym-vmbny-ntvnym
+            name: "אלגוריתמים ומבני נתונים"
+          - id: "2e9c14b5-d849-53fe-a36a-1ae1d6232973"
+            slug: arkytktvrt-mkhshbym
+            name: "ארכיטקטורת מחשבים"
+      - id: "42c05ded-6c56-5386-8324-2345a640b73f"
+        slug: tvrt-hmarkvt-vhkybrntykh
+        name: "תורת המערכות והקיברנטיקה"
+      - id: "f8e18934-af71-57d5-b825-e60f72699bc5"
+        slug: khkr-bytzvaym-vavptymyztzyh
+        name: "חקר ביצועים ואופטימיזציה"
+  - id: "ec9fbe5f-9eed-5cdb-9a2e-68f3027c83a0"
+    slug: teva
+    name: "מדעי הטבע והיקום"
+    short: "טבע"
+    children:
+      - id: "aa54c7c0-8862-5ca1-ba20-210ca71eba30"
+        slug: fizika
+        name: "פיזיקה"
+      - id: "80a04984-b3fd-5730-b4de-a8db4120972f"
+        slug: kimya
+        name: "כימיה"
+      - id: "29fb9ee5-a61c-5630-94f6-0d768b87f29c"
+        slug: astronomya-ve-astrofizika
+        name: "אסטרונומיה ואסטרופיזיקה"
+      - id: "2d543c32-b6a7-57cd-801c-447efa998f94"
+        slug: madaei-kadur-haaretz
+        name: "מדעי כדור הארץ"
+        children:
+          - id: "84a31400-3fd7-5c26-a45e-4c982563c6b5"
+            slug: geologya
+            name: "גאולוגיה"
+          - id: "b15cb13f-9738-54a0-9204-616f7940d608"
+            slug: gavpyzykh
+            name: "גאופיזיקה"
+          - id: "9db08e14-df40-5ce8-b5ea-29a29a9949d9"
+            slug: gavkymyh
+            name: "גאוכימיה"
+          - id: "2bd93355-50c0-5460-955d-2ac7af8a39db"
+            slug: mynrlvgyh-vptrvlvgyh
+            name: "מינרלוגיה ופטרולוגיה"
+      - id: "67cf7477-61f7-5a28-941f-ff93d4614a66"
+        slug: plyavntvlvgyh-vplyavbyvlvgyh
+        name: "פליאונטולוגיה ופליאוביולוגיה"
+      - id: "336de187-9243-5e88-8b0e-3e2d9731f601"
+        slug: mday-hatmvsprh-vmtavrvlvgyh
+        name: "מדעי האטמוספרה ומטאורולוגיה"
+      - id: "b861a65a-fc29-57c6-90bb-63eaf4282dd4"
+        slug: mday-havkyynvs-vhym
+        name: "מדעי האוקיינוס והים"
+      - id: "09735e37-d31d-54f3-9418-126301121f00"
+        slug: hydrvlvgyh-vmday-hmym
+        name: "הידרולוגיה ומדעי המים"
+      - id: "a4282273-5cb0-575e-bded-be5548427913"
+        slug: mday-hktbym-vhkryvspyrh
+        name: "מדעי הקטבים והקריוספירה"
+      - id: "f590cbe4-f463-51a3-9e1a-438dedfd90eb"
+        slug: gavgrpyh-pyzyt
+        name: "גאוגרפיה פיזית"
+      - id: "eabd031d-4972-5338-bc56-0ef61a3633d5"
+        slug: gyavdzyh-vmypvy
+        name: "גיאודזיה ומיפוי"
+      - id: "4a78d353-4a9a-5318-8eb8-f69a17bfa249"
+        slug: mday-haklym
+        name: "מדעי האקלים"
+      - id: "2d3f7dfc-9ba2-5b2a-9b15-16ace6025cc7"
+        slug: mday-hsbybh
+        name: "מדעי הסביבה"
+      - id: "aa6fde8c-8772-576d-8940-a184b387ed8a"
+        slug: mday-hkhvmrym
+        name: "מדעי החומרים"
+      - id: "1d1f1e65-be4e-53ff-9d89-7b2ea479fa30"
+        slug: astrvbyvlvgyh
+        name: "אסטרוביולוגיה"
+      - id: "57111eca-36a1-59b4-80d0-542f1bc2bb59"
+        slug: mdaym-plntryym-vmday-hkhll
+        name: "מדעים פלנטריים ומדעי החלל"
+  - id: "34f3ed7c-adfa-5266-a922-3263ee803027"
+    slug: hayim
+    name: "מדעי החיים"
+    short: "חיים"
+    children:
+      - id: "c41c7c3a-9f8f-5437-a416-3d5658472148"
+        slug: byvlvgyh-mvlkvlryt-vtayt
+        name: "ביולוגיה מולקולרית ותאית"
+      - id: "a7aa3af9-fdff-5b14-a86f-0447b8f19ec6"
+        slug: gntykh-vgnvmykh
+        name: "גנטיקה וגנומיקה"
+      - id: "0bc4f29f-135d-5d87-91ff-a31e35d3da9b"
+        slug: biokhimya
+        name: "ביוכימיה"
+      - id: "7e3153e2-7006-5f6b-8c79-200725f7f5ac"
+        slug: byvpyzykh-vbyvlvgyh-mbnyt
+        name: "ביופיזיקה וביולוגיה מבנית"
+      - id: "b3871af6-322a-584b-ab09-744da124a733"
+        slug: byvlvgyh-synttyt
+        name: "ביולוגיה סינתטית"
+      - id: "f68271e4-57d0-5a49-abdb-5d6c7ccf4cb2"
+        slug: mykrvbyvlvgyh
+        name: "מיקרוביולוגיה"
+        children:
+          - id: "effa4d85-224a-5ba9-b442-4c8ac5dd67a8"
+            slug: vyrvlvgyh
+            name: "וירולוגיה"
+          - id: "8422193f-ec8c-5485-8f1d-3d36c792efa2"
+            slug: mykvlvgyh
+            name: "מיקולוגיה"
+          - id: "ef45cc1f-428d-5387-96a2-d07c7c8d0acc"
+            slug: przytvlvgyh
+            name: "פרזיטולוגיה"
+      - id: "18bb2181-58f8-5ea9-8b0d-c00a5ced3d5b"
+        slug: bvtnykh-vmday-htzvmkh
+        name: "בוטניקה ומדעי הצומח"
+      - id: "02afe0a6-716a-5139-8e63-eb4ff6ce844b"
+        slug: zvavlvgyh-vmday-baly-hkhyym
+        name: "זואולוגיה ומדעי בעלי החיים"
+        children:
+          - id: "56406e44-4acf-5d74-acde-6c5c72aff12a"
+            slug: antvmvlvgyh
+            name: "אנטומולוגיה"
+          - id: "d3a65918-be16-503b-82df-70a9fe1d80dd"
+            slug: atvlvgyh
+            name: "אתולוגיה"
+      - id: "5fc0397a-891a-5137-bd50-36fa8f986e21"
+        slug: byvlvgyh-ymyt
+        name: "ביולוגיה ימית"
+      - id: "9c6a1852-0c75-5a27-939f-7c283b79a5aa"
+        slug: lymnvlvgyh
+        name: "לימנולוגיה"
+      - id: "c9ea9895-bf30-50a6-9241-576df1087845"
+        slug: akvlvgyh
+        name: "אקולוגיה"
+      - id: "3cda2800-f844-5d88-b94d-ec181dbfddb6"
+        slug: byvlvgyh-shl-hshymvr
+        name: "ביולוגיה של השימור"
+      - id: "8f1d5761-8848-584c-a26a-b214767d596c"
+        slug: tksvnvmyh-vsystmtykh
+        name: "טקסונומיה וסיסטמטיקה"
+      - id: "c48aa0b9-d659-5d6f-a69c-ca1c48e7a2a3"
+        slug: byvlvgyh-htptkhvtyt
+        name: "ביולוגיה התפתחותית"
+      - id: "dcc645b6-cd28-5a07-b038-b248ca5fd8af"
+        slug: fizyologya
+        name: "פיזיולוגיה"
+      - id: "ef8ca274-0d60-53d8-aa09-8b2f8b11673c"
+        slug: mday-hmvkh
+        name: "מדעי המוח"
+      - id: "1f444fd2-0f41-5b95-bd40-31c5060816ce"
+        slug: byvlvgyh-marktyt
+        name: "ביולוגיה מערכתית"
+      - id: "c13bf84a-b162-5ad0-852a-b6e9ad96ce3f"
+        slug: antrvpvlvgyh-byvlvgyt
+        name: "אנתרופולוגיה ביולוגית"
+      - id: "400346ba-3ce6-5d0f-9ce8-efa37d930f57"
+        slug: byvlvgyh-khyshvbyt-vbyvaynpvrmtykh
+        name: "ביולוגיה חישובית וביואינפורמטיקה"
+      - id: "b253c608-678e-5367-9d09-3931825bc590"
+        slug: byvlvgyh-kllyt
+        name: "ביולוגיה כללית"
+      - id: "26b2244c-32c6-5270-acfa-dd87e249f4bc"
+        slug: abvlvtzyh
+        name: "אבולוציה"
+  - id: "731095af-7ecb-5941-b5c5-a4d5e4641ec3"
+    slug: refua
+    name: "מדעי הרפואה והבריאות"
+    short: "רפואה"
+    children:
+      - id: "bf006deb-1a59-54c1-9d8e-27c87e3120a8"
+        slug: rpvah
+        name: "רפואה"
+        children:
+          - id: "73de17cd-d209-5aca-a0fb-4c07f0814299"
+            slug: rpvah-klynyt
+            name: "רפואה קלינית"
+          - id: "91eaed17-f827-5963-b1b8-0a38e024fd08"
+            slug: mkhkr-rpvay
+            name: "מחקר רפואי"
+          - id: "a15f9326-f3dc-537e-a626-aec489f9f0c5"
+            slug: rpvah-dkhvph-vtravmh
+            name: "רפואה דחופה וטראומה"
+      - id: "329013ae-4d26-58d3-866a-b8039f4f20ba"
+        slug: antvmyh
+        name: "אנטומיה"
+      - id: "26c372ae-09d6-56d7-a335-b5780987361d"
+        slug: ptvlvgyh
+        name: "פתולוגיה"
+      - id: "eafe146b-fff2-5d13-9589-8f6bf69bc079"
+        slug: aymvnvlvgyh
+        name: "אימונולוגיה"
+      - id: "9b0b2377-3152-58b2-8d1e-7c78d6be3cb3"
+        slug: tvksykvlvgyh
+        name: "טוקסיקולוגיה"
+      - id: "52c66dcb-461b-5ca0-8362-eac2b52d2e6a"
+        slug: epidemiologya
+        name: "אפידמיולוגיה"
+      - id: "367af61e-e6fb-5abc-ae83-707ff6ea3cfb"
+        slug: gntykh-rpvayt
+        name: "גנטיקה רפואית"
+      - id: "15407c51-9250-5aee-95c1-1f4916061cf0"
+        slug: mday-hrbyyh
+        name: "מדעי הרבייה"
+      - id: "f31f460f-29ff-5ebe-b2b2-46ed99908b27"
+        slug: mday-hshynh
+        name: "מדעי השינה"
+      - id: "28d7e163-b8e3-5289-83b7-94193064dfa0"
+        slug: briut-hatzibur
+        name: "בריאות הציבור"
+      - id: "b17688b5-8f1f-5b49-bd15-5edfa72ea18e"
+        slug: briut-olamit
+        name: "בריאות עולמית"
+      - id: "121a0f9d-8633-5e60-80a5-a63adf9136d7"
+        slug: bryavt-hsbybh-vbryavt-tasvktyt
+        name: "בריאות הסביבה ובריאות תעסוקתית"
+      - id: "5958b875-fdaf-5263-a841-96ab1f9806af"
+        slug: nyhvl-markvt-bryavt-vklklt-bryavt
+        name: "ניהול מערכות בריאות וכלכלת בריאות"
+      - id: "f7b09309-8a34-5c5c-bf24-5d2d9666b21c"
+        slug: rpvat-shynyym
+        name: "רפואת שיניים"
+      - id: "043d42ed-3f4c-5e6f-99c3-f0c61e6ab05e"
+        slug: rvkkhvt-vprmkvlvgyh
+        name: "רוקחות ופרמקולוגיה"
+      - id: "253dc880-f22c-58da-9c52-539bc554c7a4"
+        slug: syavd
+        name: "סיעוד"
+      - id: "e9fd8bb9-59d5-5af3-8983-9845b4f13668"
+        slug: myyldvt
+        name: "מיילדות"
+      - id: "7a290eab-4bb1-585c-a19f-93ca9e7897e8"
+        slug: mktzvavt-hbryavt
+        name: "מקצועות הבריאות"
+        children:
+          - id: "f13cd6ff-aee1-538d-a8ff-38e58979e98e"
+            slug: pyzyvtrpyh
+            name: "פיזיותרפיה"
+          - id: "f1c626c7-7fec-5ebd-8623-495caa517ab2"
+            slug: rypvy-baysvk
+            name: "ריפוי בעיסוק"
+          - id: "dc5a22df-e090-5e3d-a562-0d6e9e4c1ae3"
+            slug: klynavt-tkshvrt-vavdyvlvgyh
+            name: "קלינאות תקשורת ואודיולוגיה"
+          - id: "7a01911e-e0e8-58ae-96bc-0f83373984b5"
+            slug: avptvmtryh-vmday-hrayyh
+            name: "אופטומטריה ומדעי הראייה"
+          - id: "5a60d6d3-8bf5-5fce-8167-3bd1643cb8d8"
+            slug: tvtbvt-vavrtvtykh
+            name: "תותבות ואורתוטיקה"
+          - id: "d2c3a215-5c52-5673-8245-f217aa86aeb2"
+            slug: dymvt-rpvay
+            name: "דימות רפואי"
+      - id: "3ca6ab2f-9bd7-5a26-b104-c0d35f9e07d5"
+        slug: tzvnh-vdyattykh
+        name: "תזונה ודיאטטיקה"
+      - id: "0c1afbc7-cb89-5b27-9a15-dd95ec3cfb0a"
+        slug: bryavt-hnpsh
+        name: "בריאות הנפש"
+      - id: "d5848c09-d53f-5ecb-b176-ed6a1ace5935"
+        slug: mday-htnvah-vhspvrt
+        name: "מדעי התנועה והספורט"
+      - id: "9754b0e0-e373-5037-93ae-823c0291a4af"
+        slug: rpvah-dygytlyt-vbryavt-mmvkhshbt
+        name: "רפואה דיגיטלית ובריאות ממוחשבת"
+      - id: "0fc5ca82-d7c6-5dcb-bb3d-630bee9936a7"
+        slug: rpvah-mshptyt
+        name: "רפואה משפטית"
+      - id: "229e894e-5058-5659-8964-8642da987c64"
+        slug: refua-veterinarit
+        name: "רפואה וטרינרית"
+      - id: "9ba701ab-d949-5fb5-a0ef-806cfbb38850"
+        slug: mday-hbryavt-vhrpvah-hmvnat
+        name: "מדעי הבריאות והרפואה המונעת"
+      - id: "861ae38d-4534-54a1-98b9-b136eb0ecdcc"
+        slug: mday-hmabdh-hrpvayt
+        name: "מדעי המעבדה הרפואית"
+      - id: "a3aa0bc6-c0f7-5443-8d4b-bcbff8a05347"
+        slug: rpvat-shykvm
+        name: "רפואת שיקום"
+  - id: "bd8b66db-160c-5911-a9a8-f184c00d4b1f"
+    slug: handasa
+    name: "הנדסה וטכנולוגיה"
+    short: "הנדסה"
+    children:
+      - id: "564e4ba4-0b74-5a87-b34c-3314f5c141b8"
+        slug: handasat-ezrahit
+        name: "הנדסה אזרחית"
+      - id: "06f98956-0a65-5140-8a02-a7cebd46330a"
+        slug: hndst-tkhbvrh-vlvgystykh
+        name: "הנדסת תחבורה ולוגיסטיקה"
+      - id: "60355185-e781-5fea-befd-ddac64b73834"
+        slug: hndst-mkvnvt
+        name: "הנדסת מכונות"
+      - id: "a4154c38-b115-5b15-bc56-470d28e3b5f6"
+        slug: hndst-rkb
+        name: "הנדסת רכב"
+      - id: "cfd08a26-0586-5544-b79a-dcfe7369b78e"
+        slug: hndsh-avptyt-vpvtvnykh
+        name: "הנדסה אופטית ופוטוניקה"
+      - id: "551abefa-3a42-5009-8a9f-f343f8a5549e"
+        slug: hndst-tkshvrt-vtlkvmvnyktzyh
+        name: "הנדסת תקשורת וטלקומוניקציה"
+      - id: "e09094f9-c483-55e4-86ae-622060bc066f"
+        slug: handasat-makhshevim
+        name: "הנדסת מחשבים"
+      - id: "2cbc0ddc-5276-5d59-be88-8a2d0127ab7f"
+        slug: handasat-tokhna
+        name: "הנדסת תוכנה"
+      - id: "62bfbe94-89c8-5220-9ca3-cbc0f537d543"
+        slug: hndst-syybr-vabtkht-myda
+        name: "הנדסת סייבר ואבטחת מידע"
+      - id: "8686bee3-7eb5-51aa-8563-495f8539eaac"
+        slug: hndst-bkrh-vavtvmtzyh
+        name: "הנדסת בקרה ואוטומציה"
+      - id: "4530e09b-7a41-548c-9510-d28bc7622c84"
+        slug: hndsh-kymyt
+        name: "הנדסה כימית"
+      - id: "442fff6e-a3d3-5cad-81d9-132966127619"
+        slug: hndst-npt-vgz
+        name: "הנדסת נפט וגז"
+      - id: "7b0dc9d6-6f62-5576-a5d0-0592397240d6"
+        slug: handasa-bio-refuit
+        name: "הנדסה ביו-רפואית"
+      - id: "e7657d96-1bc0-58e9-aec2-6287ea66f715"
+        slug: hndst-tashyyh-vnyhvl
+        name: "הנדסת תעשייה וניהול"
+      - id: "c73042c3-b5cd-5dec-b900-5642d7052ce5"
+        slug: hndst-avvyrvnavtykh-vkhll
+        name: "הנדסת אווירונאוטיקה וחלל"
+      - id: "e68ce494-53d1-5212-9735-5677564fd128"
+        slug: hndst-mym-vhydrvtknykh
+        name: "הנדסת מים והידרוטכניקה"
+      - id: "1dbd1a7a-4011-51d3-89cf-9fbcd4c929c0"
+        slug: hndst-anrgyh
+        name: "הנדסת אנרגיה"
+      - id: "f820e00e-e588-5f9d-a150-98c46909aef0"
+        slug: hndst-grayn
+        name: "הנדסת גרעין"
+      - id: "bbcd43b6-9116-5c67-b5d4-4a985158c377"
+        slug: hndsh-kvvntyt-vtknvlvgyvt-kvvntyvt
+        name: "הנדסה קוונטית וטכנולוגיות קוונטיות"
+      - id: "844dcd15-9da4-588e-8c67-62a78e9b1cf9"
+        slug: hndst-kryyh-vmynrlym
+        name: "הנדסת כרייה ומינרלים"
+      - id: "cd207bea-d5dd-52e4-a241-06fe83582e09"
+        slug: hndsh-ymyt
+        name: "הנדסה ימית"
+      - id: "688fa78f-ea5e-5fdf-b6c9-5e9e776fd73e"
+        slug: handasat-maarakhot
+        name: "הנדסת מערכות"
+      - id: "38ab3e27-ee1f-5b8a-b4f5-ff41d1bf2c23"
+        slug: rvbvtykh-vmktrvnykh
+        name: "רובוטיקה ומכטרוניקה"
+      - id: "6f4b85b5-ccb0-5978-83f1-3bae3f88967d"
+        slug: hndst-akvstykh
+        name: "הנדסת אקוסטיקה"
+      - id: "642de36e-5e5b-51f8-b5c4-0f7bb5248ac2"
+        slug: hndst-tkstyl
+        name: "הנדסת טקסטיל"
+      - id: "9234a427-8613-576b-a96b-3b0d0354b32a"
+        slug: btykhvt-amynvt-vaykvt-bhndsh
+        name: "בטיחות, אמינות ואיכות בהנדסה"
+      - id: "15e3b7bc-067e-5a92-aadd-ce7e0920842f"
+        slug: byvtknvlvgyh
+        name: "ביוטכנולוגיה"
+      - id: "c81f51f6-e9af-5b22-94a8-7b0f80d1f21a"
+        slug: nnvtknvlvgyh
+        name: "ננוטכנולוגיה"
+      - id: "a44d2d8d-5e36-53b7-af72-1be01b3731b9"
+        slug: tknvlvgyvt-yytzvr
+        name: "טכנולוגיות ייצור"
+      - id: "96b60e21-d384-5e9c-a483-7da5398fb78c"
+        slug: markvt-myda-vtknvlvgyvt-myda
+        name: "מערכות מידע וטכנולוגיות מידע"
+      - id: "7ba8d337-a8ec-5763-a21e-489479834fc3"
+        slug: handasat-hashmal-ve-elektronika
+        name: "הנדסת חשמל ואלקטרוניקה"
+      - id: "cac6adb7-c36d-51cf-90ff-c3f384cc2eac"
+        slug: hndst-sbybh
+        name: "הנדסת סביבה"
+      - id: "ca118934-624c-57aa-ad5b-240f438fc47e"
+        slug: hndst-khvmrym
+        name: "הנדסת חומרים"
+  - id: "e1c5e702-b84c-59af-b149-c20b5a3aac31"
+    slug: haklaut
+    name: "חקלאות, מזון ובעלי חיים"
+    short: "חקלאות"
+    children:
+      - id: "1927f618-51b7-5c19-8551-034fd651813d"
+        slug: mday-hkhklavt
+        name: "מדעי החקלאות"
+      - id: "65cda785-9899-5707-b501-472b10ea543f"
+        slug: agrvnvmyh
+        name: "אגרונומיה"
+      - id: "8120b3f7-bd6b-5927-8d35-fff91c56b652"
+        slug: agrvakvlvgyh
+        name: "אגרואקולוגיה"
+      - id: "984d10a5-6316-534a-a67f-74c84b587eeb"
+        slug: khklavt-mdyykt-vagrvtknvlvgyh
+        name: "חקלאות מדייקת ואגרוטכנולוגיה"
+      - id: "57e962ad-e9a2-5a9b-bb38-efc3c51e2d85"
+        slug: mday-hkrka
+        name: "מדעי הקרקע"
+      - id: "45da371a-f983-59a6-b75c-6e89eff0c3a5"
+        slug: mday-htzvmkh-hkhklay
+        name: "מדעי הצומח החקלאי"
+      - id: "79ab960e-4666-51e6-b4df-0729c76df732"
+        slug: hgnt-htzvmkh-vptvlvgyh-shl-tzmkhym
+        name: "הגנת הצומח ופתולוגיה של צמחים"
+      - id: "48bb162a-c62a-5191-a379-4517f897283f"
+        slug: gnnvt-nvy
+        name: "גננות נוי"
+      - id: "2fc3b701-921a-53e9-9f98-ae4cf08dc864"
+        slug: byvtknvlvgyh-khklayt
+        name: "ביוטכנולוגיה חקלאית"
+      - id: "debce9dd-1c31-5ef6-9041-0a431c731bcc"
+        slug: bryavt-baly-khyym-vrvvkhtm
+        name: "בריאות בעלי חיים ורווחתם"
+      - id: "9e27cac3-0dfc-5f54-b55c-656e45dd2afe"
+        slug: yarnvt
+        name: "יערנות"
+      - id: "fb79a3be-ff8f-5c69-95b7-832591abd33e"
+        slug: shmyrt-tba-vnyhvl-khyvt-br
+        name: "שמירת טבע וניהול חיות בר"
+      - id: "c3a3cdbc-8b95-5542-b845-2a010d6cb391"
+        slug: dyg-vkhklavt-ymyt
+        name: "דיג וחקלאות ימית"
+      - id: "57c570f7-b5c7-5895-a674-25c0fa199aed"
+        slug: hshkyh-vmshaby-mym-bkhklavt
+        name: "השקיה ומשאבי מים בחקלאות"
+      - id: "672f2676-7c3f-54c3-9eab-66bb5a3c3e68"
+        slug: hndsh-khklayt-vmykvn
+        name: "הנדסה חקלאית ומיכון"
+      - id: "c7e8a967-68c7-537e-b9e4-5c40ec6204ba"
+        slug: klklh-khklayt-vmdynyvt-khklayt
+        name: "כלכלה חקלאית ומדיניות חקלאית"
+      - id: "fbe30113-dbcb-55de-ac28-4373f99b7be7"
+        slug: mday-hmzvn
+        name: "מדעי המזון"
+      - id: "99397c32-5d1b-5cac-a605-4f36337d0997"
+        slug: btykhvt-mzvn-vrgvltzyh
+        name: "בטיחות מזון ורגולציה"
+      - id: "56e8a8c4-921c-5b8e-906a-e65c265ac0d1"
+        slug: markvt-mzvn-vbytkhvn-tzvnty
+        name: "מערכות מזון וביטחון תזונתי"
+      - id: "56721845-5ddf-5912-880e-231e8616bd43"
+        slug: mday-baly-hkhyym
+        name: "מדעי בעלי החיים"
+      - id: "4eb4b7b2-5f99-5d90-aa15-b2732fa6e32b"
+        slug: tknvlvgyyt-mzvn
+        name: "טכנולוגיית מזון"
+  - id: "62ffc480-4595-509c-be7b-3c565848640b"
+    slug: hevra
+    name: "מדעי החברה"
+    short: "חברה"
+    children:
+      - id: "ae5212b3-c2a8-5883-a2bc-7fbdb51b42b7"
+        slug: svtzyvlvgyh
+        name: "סוציולוגיה"
+      - id: "7e98ff9f-2c56-5c27-ba57-a102737f2605"
+        slug: antrvpvlvgyh
+        name: "אנתרופולוגיה"
+      - id: "a6ea53bb-b6db-5edf-9b8a-7b0e4ed50f87"
+        slug: psikhologya
+        name: "פסיכולוגיה"
+      - id: "9b446023-9ae1-5f40-993d-e01fb642bb1a"
+        slug: mday-hkvgnytzyh
+        name: "מדעי הקוגניציה"
+      - id: "e732e337-d058-589c-a3bb-4576abd6403a"
+        slug: mday-hhtnhgvt
+        name: "מדעי ההתנהגות"
+      - id: "de6164f0-f907-584c-8af7-f516c5134a3d"
+        slug: klklh
+        name: "כלכלה"
+        children:
+          - id: "8a3ba1cf-59ea-5dd7-8711-d6da52717e50"
+            slug: akvnvmtrykh-vklklh-kmvtyt
+            name: "אקונומטריקה וכלכלה כמותית"
+          - id: "e8f02a61-10a5-5c38-8cc6-44063250bcad"
+            slug: klklh-yyshvmyt
+            name: "כלכלה יישומית"
+      - id: "e8050914-1606-5501-bab1-10237201c33d"
+        slug: mada-hamedina
+        name: "מדע המדינה"
+      - id: "b0d6d9dc-3fc3-58d5-9a0f-c6b930f05d69"
+        slug: ykhsym-bynlavmyym
+        name: "יחסים בינלאומיים"
+      - id: "5e9a99e6-7eaf-5807-a6cd-f93a7fcf13a7"
+        slug: lymvdy-shlvm-vkvnplykt
+        name: "לימודי שלום וקונפליקט"
+      - id: "65460762-205c-517b-939e-8f9aa6c3dd60"
+        slug: mishpatim
+        name: "משפטים"
+      - id: "dbb5c5f4-43aa-5501-9065-8cdcd5901066"
+        slug: mnhl-askym-vnyhvl
+        name: "מנהל עסקים וניהול"
+        children:
+          - id: "259e6f23-9558-53aa-a81b-b9115ce19413"
+            slug: yzmvt-vkhdshnvt
+            name: "יזמות וחדשנות"
+          - id: "9fd90ed8-5b85-55a8-a8de-ae19d4ffda5d"
+            slug: shyvvk
+            name: "שיווק"
+          - id: "8d8fb35b-efd9-57d3-bf81-5e140d3e1308"
+            slug: khshbvnavt
+            name: "חשבונאות"
+          - id: "86fd3140-32f8-5535-885b-7a1827ece89d"
+            slug: mymvn-vbnkavt
+            name: "מימון ובנקאות"
+          - id: "7a7070db-b2ac-5efe-a374-1818bad02de6"
+            slug: bytvkh-vnyhvl-sykvnym
+            name: "ביטוח וניהול סיכונים"
+          - id: "7a3b4dfb-21e9-5703-a60f-c1f8febd4e52"
+            slug: nyhvl-tpavl-vshrshravt-aspkh
+            name: "ניהול תפעול ושרשראות אספקה"
+          - id: "64d6b970-ecaa-5d8e-a186-884e8a0980c5"
+            slug: nyhvl-mshaby-anvsh-vhtnhgvt-argvnyt
+            name: "ניהול משאבי אנוש והתנהגות ארגונית"
+      - id: "a85d3a8a-c5f3-575c-a3ac-33f93120abd9"
+        slug: avoda-sotzialit
+        name: "עבודה סוציאלית"
+      - id: "c8a47ece-6e54-573a-b235-5cd8471d772d"
+        slug: krymynvlvgyh
+        name: "קרימינולוגיה"
+      - id: "984cef60-9afe-545a-8422-71d9aae38287"
+        slug: shytvr-vakypt-khvk
+        name: "שיטור ואכיפת חוק"
+      - id: "39682871-865f-52e1-95f7-dbd902239829"
+        slug: limudei-hagira-ve-tfutzot
+        name: "לימודי הגירה ותפוצות"
+      - id: "35dd0272-3123-5fbb-9875-2a02525c6fcf"
+        slug: gavgrpyh-anvshyt
+        name: "גאוגרפיה אנושית"
+      - id: "39f277c8-07ce-5494-8a28-bd5ecaee218f"
+        slug: limudei-pituah
+        name: "לימודי פיתוח"
+      - id: "30a0d670-f010-5b29-be72-a094e03accdc"
+        slug: tkshvrt-mdyh-vaytvnavt
+        name: "תקשורת, מדיה ועיתונאות"
+      - id: "ea715c50-7963-5056-84aa-c36eb8494172"
+        slug: mday-hmyda-vhsprnvt
+        name: "מדעי המידע והספרנות"
+      - id: "c14dd350-2d17-58d7-87c7-d5428fcf9028"
+        slug: lymvdy-mgdr
+        name: "לימודי מגדר"
+      - id: "c347ccac-4d71-5423-a1ef-8b3e519d027f"
+        slug: lymvdy-abvdh-vargvnym
+        name: "לימודי עבודה וארגונים"
+      - id: "1fc598da-f008-5053-a0da-bae808a7a582"
+        slug: lymvdy-bytkhvn-vastrtgyh
+        name: "לימודי ביטחון ואסטרטגיה"
+      - id: "d7ae0742-1d11-56c6-a3f7-a1826e6f516d"
+        slug: tyyrvt-vpnay
+        name: "תיירות ופנאי"
+      - id: "0ffcbde2-3fdc-5464-912a-f3cb9261aa66"
+        slug: psykvtrpyh-vyyavtz
+        name: "פסיכותרפיה וייעוץ"
+      - id: "002c455b-5ac5-5cfd-b29a-eb80f10cf54b"
+        slug: dmvgrpyh
+        name: "דמוגרפיה"
+      - id: "6139e2a6-5df5-5586-882e-e1be5b201854"
+        slug: mnhl-tzybvry-vmdynyvt-tzybvryt
+        name: "מנהל ציבורי ומדיניות ציבורית"
+  - id: "d86565f6-cf99-5828-915c-c84f51c77441"
+    slug: ruach
+    name: "מדעי הרוח"
+    short: "רוח"
+    children:
+      - id: "86e767ef-fc5f-540d-aca9-b734cdd0bb4c"
+        slug: historya
+        name: "היסטוריה"
+      - id: "305dd88a-39ba-5cb7-896d-33a1d0be021d"
+        slug: dtvt-vtyavlvgyh
+        name: "דתות ותיאולוגיה"
+      - id: "3a5f48a8-5a44-5590-8576-03fedeb2bebd"
+        slug: mday-hyhdvt-vlymvdy-mkra
+        name: "מדעי היהדות ולימודי מקרא"
+      - id: "b6953fd7-a633-522f-9ebc-73f506cf9865"
+        slug: blshnvt
+        name: "בלשנות"
+      - id: "c04f93ee-19c6-5c60-9263-5c545725248f"
+        slug: sifrut
+        name: "ספרות"
+        children:
+          - id: "2a2d0b46-38cc-591b-b259-91fffe6ef3e1"
+            slug: sprvt-hshvvatyt
+            name: "ספרות השוואתית"
+          - id: "9f33e86a-4c76-5574-bc6a-5535ff43cdb0"
+            slug: ktybh-yvtzrt
+            name: "כתיבה יוצרת"
+      - id: "5c5b6a35-a2c0-5500-ab90-a6ae7e3817b5"
+        slug: lymvdy-shpvt
+        name: "לימודי שפות"
+      - id: "4fe4461e-d532-5683-8e4d-57ac69f87b29"
+        slug: tvrt-htrgvm
+        name: "תורת התרגום"
+      - id: "588b306e-2808-5983-b6f4-54a232dc67cf"
+        slug: rtvrykh-vkhkr-hshykh
+        name: "רטוריקה וחקר השיח"
+      - id: "269556cc-971c-5721-b1e5-d45772307b50"
+        slug: pvlklvr-vmytvlvgyh
+        name: "פולקלור ומיתולוגיה"
+      - id: "fd01eacc-d3cb-5383-9b2d-6620735b4d9d"
+        slug: arkavlvgyh
+        name: "ארכאולוגיה"
+      - id: "5af07569-4b8b-5f40-a2e2-dbb57b0e36b0"
+        slug: lymvdym-klasyym
+        name: "לימודים קלאסיים"
+      - id: "660c781b-70f9-5042-ad6c-06a611fa39bc"
+        slug: pylvlvgyh-vbykvrt-nvskh
+        name: "פילולוגיה וביקורת נוסח"
+      - id: "4a787249-884d-5827-8e83-8714a4dab264"
+        slug: filosofya
+        name: "פילוסופיה"
+      - id: "e2bdf603-5e5d-5a52-8a1e-b97f8e7dfca7"
+        slug: lymvdy-trbvt
+        name: "לימודי תרבות"
+      - id: "1d7664b1-05f5-57e1-98d9-629eff1e1ebb"
+        slug: lymvdym-azvryym
+        name: "לימודים אזוריים"
+      - id: "87fc53b7-9cca-540f-9096-649277572cf6"
+        slug: lymvdy-tzyvvylyztzyvt
+        name: "לימודי ציוויליזציות"
+      - id: "34396519-5461-57c7-b66e-05d36ff56686"
+        slug: lymvdy-ylydym-vamym-ylydyym
+        name: "לימודי ילידים ועמים ילידיים"
+      - id: "d7ad8594-fae1-544f-8ca1-498034ddfaac"
+        slug: lymvdy-kvlvnyalyzm-vpvst-kvlvnyalyzm
+        name: "לימודי קולוניאליזם ופוסט-קולוניאליזם"
+      - id: "64cf9582-c3f3-519d-baf8-05185cac9686"
+        slug: hystvryh-shl-hamnvt
+        name: "היסטוריה של האמנות"
+      - id: "1d0f0537-6595-59ed-b3e7-065028a7a515"
+        slug: hystvryh-shl-hmda
+        name: "היסטוריה של המדע"
+      - id: "6f32ecff-78c1-5b2c-844f-38ea41bcdbff"
+        slug: hystvryh-shl-hrayvnvt
+        name: "היסטוריה של הרעיונות"
+      - id: "ee7f8b51-6c4a-5fe3-9461-e97f642824a4"
+        slug: lymvdy-mvrsht
+        name: "לימודי מורשת"
+      - id: "9260841e-4841-57b3-b502-3a693b60e45a"
+        slug: lymvdy-hshvah-vkhkr-rtzkh-am
+        name: "לימודי השואה וחקר רצח עם"
+  - id: "164fac8d-80b7-5655-b5b7-7e72f12b34ab"
+    slug: omanut
+    name: "אמנויות, עיצוב ואדריכלות"
+    short: "אמנות"
+    children:
+      - id: "42a45de9-f991-51ab-bff0-8411a8962db7"
+        slug: amnvt-khzvtyt
+        name: "אמנות חזותית"
+        children:
+          - id: "f52c551a-3a07-5ee7-8cf5-e3ff58e50d02"
+            slug: tzyvr-vpysvl
+            name: "ציור ופיסול"
+          - id: "c654b273-d03b-51c4-ad2d-d3ea1edc2943"
+            slug: tzylvm
+            name: "צילום"
+          - id: "6ded4238-86c2-5b25-9858-40ec07f28d95"
+            slug: ayvr-vkvmyks
+            name: "איור וקומיקס"
+          - id: "b7ae4474-11e5-533c-a598-c9ee7b284432"
+            slug: amnvt-kvlyt-vsavnd
+            name: "אמנות קולית וסאונד"
+      - id: "0e84cd28-f1c4-50b4-add2-6bcbe81b1a0d"
+        slug: aytzvb-grpy-vtkshvrt-khzvtyt
+        name: "עיצוב גרפי ותקשורת חזותית"
+      - id: "87a309d8-0f99-51a5-9971-6fbc37e9363a"
+        slug: klygrpyh-vtypvgrpyh
+        name: "קליגרפיה וטיפוגרפיה"
+      - id: "e6708057-c375-5905-ac07-82e2859c185a"
+        slug: aytzvb-tashyyty
+        name: "עיצוב תעשייתי"
+      - id: "86907349-eb2e-5d98-ab54-aac4ac7dfae5"
+        slug: aytzvb-ayntraktzyh-vkhvvyyt-mshtmsh
+        name: "עיצוב אינטראקציה וחוויית משתמש"
+      - id: "c23740f8-2780-5858-9dd1-d06c27b80f60"
+        slug: aytzvb-avpnh-vtkstyl
+        name: "עיצוב אופנה וטקסטיל"
+      - id: "43e0fa2c-0713-50d8-956d-4ed12aab7c45"
+        slug: krmykh-zkvkyt-vavmnvyvt-mlakh
+        name: "קרמיקה, זכוכית ואומנויות מלאכה"
+      - id: "ff311121-21b6-5b39-b82e-eec07246dd5d"
+        slug: adryklvt
+        name: "אדריכלות"
+      - id: "44b9c6fb-4dc6-531e-8e6f-767f8d00fdb6"
+        slug: adryklvt-nvp
+        name: "אדריכלות נוף"
+      - id: "6c9926e9-2d61-5c01-a33a-ac3fd72abbe3"
+        slug: tknvn-ayrvny-vazvry
+        name: "תכנון עירוני ואזורי"
+      - id: "b07a2675-75bc-5e56-943d-37c70eac9c19"
+        slug: mvzykh
+        name: "מוזיקה"
+      - id: "75c58142-bd0b-5b5d-97fc-ce8a1566a994"
+        slug: mvzykvlvgyh-vatnvmvzykvlvgyh
+        name: "מוזיקולוגיה ואתנומוזיקולוגיה"
+      - id: "f1b462a6-3b19-57b5-809c-889491d7ea5e"
+        slug: amnvyvt-hbmh
+        name: "אמנויות הבמה"
+        children:
+          - id: "d5a0b154-f121-5d0e-a14a-3e6ab437029a"
+            slug: tyatrvn
+            name: "תיאטרון"
+          - id: "cfbddfdb-b604-5aba-9af1-e57ed372b5f3"
+            slug: mkhvl
+            name: "מחול"
+          - id: "aa75ba59-b8de-5093-8e24-df96b9656683"
+            slug: amnvt-hmvpa
+            name: "אמנות המופע"
+          - id: "080eeef9-89bc-5bff-8c01-a8ce15786e68"
+            slug: aytzvb-bmh-vtpavrh
+            name: "עיצוב במה ותפאורה"
+      - id: "169e6fe1-264b-5fae-8459-a1e6ec8149ff"
+        slug: kvlnva-vtlvvyzyh
+        name: "קולנוע וטלוויזיה"
+      - id: "44cf360b-da57-5aa5-b4f4-d3c84577c28e"
+        slug: anymtzyh-vamnvt-dygytlyt
+        name: "אנימציה ואמנות דיגיטלית"
+      - id: "40b8e683-bfaa-58a8-8dd9-dbc9c8985ba7"
+        slug: aytzvb-mshkhkym
+        name: "עיצוב משחקים"
+      - id: "620975a1-d43f-56a9-b794-43405dc165c1"
+        slug: shymvr-vshkhzvr-amnvt
+        name: "שימור ושחזור אמנות"
+      - id: "224ea403-e21f-5e00-adb8-554167673454"
+        slug: tavryh-vbykvrt-shl-amnvt
+        name: "תאוריה וביקורת של אמנות"
+      - id: "03bfeb89-ab57-55a7-af0c-daae43c612cc"
+        slug: avtzrvt-vmvzyavlvgyh
+        name: "אוצרות ומוזיאולוגיה"
+      - id: "50c51c3d-ff56-541a-9120-c8d356c6ad03"
+        slug: aytzvb-pnym
+        name: "עיצוב פנים"
+  - id: "5e20c6ca-5711-5f56-9e66-8758d37a845f"
+    slug: hinukh
+    name: "מדעי החינוך והלמידה"
+    short: "חינוך"
+    children:
+      - id: "ae93f92f-2a0c-5fa2-866e-800c5dfd21fa"
+        slug: khynvk
+        name: "חינוך"
+      - id: "e81b580a-6a37-5516-826b-504782545748"
+        slug: svtzyvlvgyh-shl-hkhynvk
+        name: "סוציולוגיה של החינוך"
+      - id: "28e2a5f6-31d2-55ea-9d4b-c652ea62f955"
+        slug: hystvryh-shl-hkhynvk
+        name: "היסטוריה של החינוך"
+      - id: "57dc217b-447b-5978-8bf3-9bde963e2160"
+        slug: pdgvgyh
+        name: "פדגוגיה"
+      - id: "acea354a-47c1-50ea-93a6-11682c802a9e"
+        slug: dydktykh-shl-mktzvavt
+        name: "דידקטיקה של מקצועות"
+      - id: "7c895efb-e7fc-5213-8a77-f27f2b926237"
+        slug: hinukh-legil-harakh
+        name: "חינוך לגיל הרך"
+      - id: "18416754-30e7-57a0-b09b-24b14d3b4a33"
+        slug: psykvlvgyh-khynvkyt
+        name: "פסיכולוגיה חינוכית"
+      - id: "e2bd144e-f83d-5581-ac5d-3d7a6e8b4f66"
+        slug: yyavtz-khynvky
+        name: "ייעוץ חינוכי"
+      - id: "5bca750d-0f8c-53f6-b152-1419fb2d80f2"
+        slug: khynvk-myvkhd
+        name: "חינוך מיוחד"
+      - id: "c6e1ef74-aa11-5b35-9d1e-ac60424924d5"
+        slug: khynvk-blty-pvrmly
+        name: "חינוך בלתי-פורמלי"
+      - id: "ef26656f-9f2f-52c2-a367-b64fa0a9d493"
+        slug: hkshrt-mvrym
+        name: "הכשרת מורים"
+      - id: "0b7e8ea5-1ab7-5be3-a51a-f9e951df910d"
+        slug: nyhvl-vmnhygvt-bkhynvk
+        name: "ניהול ומנהיגות בחינוך"
+      - id: "6a6f671f-1f62-52c1-9ed6-d202fa6db1c8"
+        slug: tknvlvgyvt-lmydh
+        name: "טכנולוגיות למידה"
+      - id: "43b46f1f-7b0e-5a85-97ff-4d8bcb5151d7"
+        slug: khynvk-mday-vtknvlvgy
+        name: "חינוך מדעי וטכנולוגי"
+      - id: "def184a6-7887-5c71-8840-aacf94b9920a"
+        slug: khynvk-mktzvay-vhkshrh-mktzvayt
+        name: "חינוך מקצועי והכשרה מקצועית"
+      - id: "32135213-e91e-549f-bab8-19b76f3c0ee2"
+        slug: lmydh-lavrk-hkhyym
+        name: "למידה לאורך החיים"
+      - id: "65e3f5d7-934f-58d0-b181-b8b629b2e5cb"
+        slug: hshklh-gbvhh-vmdynyvt-khynvk
+        name: "השכלה גבוהה ומדיניות חינוך"
+      - id: "c618ca22-1070-511d-92c4-81d9ecd4b277"
+        slug: mdydh-vharkh-bkhynvk
+        name: "מדידה והערכה בחינוך"
+      - id: "c53a37c3-51ac-503b-9797-f646c30afe07"
+        slug: tknvn-lymvdym-vhvrah
+        name: "תכנון לימודים והוראה"
+      - id: "548bf8e4-6397-5743-a707-daffcdeed160"
+        slug: avryynvt-vkhynvk-lshvny
+        name: "אוריינות וחינוך לשוני"
+      - id: "54255213-d13a-5bdc-b625-04e85d5efe38"
+        slug: pylvsvpyh-shl-hkhynvk
+        name: "פילוסופיה של החינוך"
+  - id: "4ef01348-6426-5077-88de-8a3f4ea963f6"
+    slug: bein-thumi
+    name: "תחומים בין-תחומיים"
+    short: "בינתחומי"
+    children:
+      - id: "813993a4-faeb-55c0-91ed-471cf97e78b4"
+        slug: mdaym-pvrnzyym
+        name: "מדעים פורנזיים"
+      - id: "0a5cd139-d58f-5885-9fec-0ea64761d088"
+        slug: lymvdym-ayrvnyym-vmtrvpvlynyym
+        name: "לימודים עירוניים ומטרופוליניים"
+      - id: "ba4edd9b-1356-58be-9054-49c4f9b6f4d8"
+        slug: mday-hkyymvt
+        name: "מדעי הקיימות"
+      - id: "507cb8bd-19a5-5a13-9df6-a34d9fd13012"
+        slug: grvntvlvgyh-vlymvdy-hzknh
+        name: "גרונטולוגיה ולימודי הזקנה"
+      - id: "8cb5e321-f94d-5802-ac22-45511d88678f"
+        slug: byvatykh-vatykh-yyshvmyt
+        name: "ביואתיקה ואתיקה יישומית"
+      - id: "af6a1de8-dc0f-502a-a29a-0a8a44116417"
+        slug: mday-hrvkh-hdygytlyym
+        name: "מדעי הרוח הדיגיטליים"
+      - id: "bc052b38-0804-5d61-8732-c2d16d07dd2d"
+        slug: psykvmtrykh-vmdydh-psykvlvgyt
+        name: "פסיכומטריקה ומדידה פסיכולוגית"
+      - id: "8847001a-ebfb-5c42-9071-929cd9196956"
+        slug: mday-hasvnvt-vnyhvl-mtzby-khyrvm
+        name: "מדעי האסונות וניהול מצבי חירום"
+      - id: "051fe527-c0f5-58a9-b822-9dcd6e564354"
+        slug: bryavt-akht-adm-baly-khyym-vsbybh
+        name: "בריאות אחת (אדם, בעלי חיים וסביבה)"
+      - id: "604a474f-1858-5feb-b8af-1c34b2c23853"
+        slug: khkr-hatyd-vatydnvt
+        name: "חקר העתיד ועתידנות"
+      - id: "6876d8e9-fbce-5eaa-8a7c-894d018a2248"
+        slug: mdynyvt-mda-vkhdshnvt
+        name: "מדיניות מדע וחדשנות"
+      - id: "6a388394-f033-5d3b-9494-ac813b5731d4"
+        slug: mkhkry-mda-tknvlvgyh-vkhbrh
+        name: "מחקרי מדע, טכנולוגיה וחברה (STS)"
+      - id: "78de3e1d-98e6-5190-899d-98e51ecfba2e"
+        slug: mday-hmvrkbvt-vkhkr-rshtvt
+        name: "מדעי המורכבות וחקר רשתות"

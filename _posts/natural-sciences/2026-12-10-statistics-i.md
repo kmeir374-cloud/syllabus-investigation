@@ -3,6 +3,7 @@ layout: post
 title: "סטטיסטיקה — איך לומדים להקשיב לנתונים ולקבל החלטות בעולם העסקים"
 date: 2026-12-10 22:00:00 +0200
 section: מדעי הטבע
+domain_path: formalim/statistika-ve-histabrut
 institution: Epoka University
 model: Grok
 description: "חשיפה לעולם הסטטיסטיקה דרך הקורס Statistics I באוניברסיטת אפוקה: מהי סטטיסטיקה, מהם מושגי היסוד שלה, איך נעים מתיאור נתונים להסקה ולהסתברות, ולמה היא כלי חיוני בעסקים, בשיווק ובלוגיסטיקה."

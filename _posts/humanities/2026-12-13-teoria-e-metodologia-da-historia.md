@@ -3,6 +3,7 @@ layout: post
 title: תיאוריה ומתודולוגיה של ההיסטוריה — להבין כיצד נוצר ידע היסטורי
 date: 2026-12-13 08:00:00 +0200
 section: מדעי הרוח
+domain_path: ruach/historya
 institution: Universidade de Brasília
 model: ChatGPT
 description: "מסע אל דרכי החשיבה שמעצבות את הידע ההיסטורי, מן הסוציולוגיה והרפלקסיביות ועד תרבות, חברה, רעיונות ופוליטיקה"

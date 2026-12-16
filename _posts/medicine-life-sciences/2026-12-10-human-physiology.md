@@ -3,6 +3,7 @@ layout: post
 title: "פיזיולוגיה אנושית: איך הגוף שומר על עצמו בחיים"
 date: 2026-12-10 23:30:00 +0200
 section: רפואה ומדעי החיים
+domain_path: hayim/fizyologya
 institution: University of British Columbia
 model: DeepSeek
 description: מסע בעקבות סילבוס הקורס CAPS301 באוניברסיטת בריטיש קולומביה — מהתא הבודד ועד מערכות הגוף השלמות, ואיך כולן פועלות יחד כדי לשמור על שיווי משקל

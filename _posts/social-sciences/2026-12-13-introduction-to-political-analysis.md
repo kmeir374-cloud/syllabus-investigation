@@ -3,6 +3,7 @@ layout: post
 title: מבוא לניתוח פוליטי — להבין איך פועלת הפוליטיקה
 date: 2026-12-13 08:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/mada-hamedina
 institution: University of the West Indies Global Campus
 model: Grok
 description: מסע נגיש אל יסודות הניתוח הפוליטי, מהמדינה והדמוקרטיה ועד הצבעה, צעירים וגלובליזציה בקריביים

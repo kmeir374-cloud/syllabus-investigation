@@ -3,6 +3,7 @@ layout: post
 title: "רדיקלים חופשיים בביולוגיה וברפואה: הצצה לקורס ייחודי בטכניון"
 date: 2026-12-16 08:20:00 +0200
 section: רפואה ומדעי החיים
+domain_path: hayim/biokhimya
 institution: Technion - Israel Institute of Technology
 model: Grok
 description: "סקירה מעמיקה של קורס Free Radicals in Biology and Medicine בטכניון – כיצד מחמצנים ונוגדי חמצון מעצבים בריאות, מחלה וטיפול"

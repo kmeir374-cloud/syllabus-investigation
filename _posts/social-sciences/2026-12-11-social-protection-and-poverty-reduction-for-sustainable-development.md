@@ -3,6 +3,7 @@ layout: post
 title: הגנה חברתית והפחתת עוני למען פיתוח בר־קיימא
 date: 2026-12-11 08:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/avoda-sotzialit
 institution: Lilongwe University of Agriculture and Natural Resources
 model: ChatGPT
 description: "מבוא להגנה חברתית במלאווי ובעולם, הקשר ליעדי הפיתוח בר־הקיימא, ותכנון ויישום של מערכות המפחיתות עוני, פגיעות ואי־שוויון"

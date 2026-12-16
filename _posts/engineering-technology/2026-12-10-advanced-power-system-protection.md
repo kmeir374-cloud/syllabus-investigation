@@ -3,6 +3,7 @@ layout: post
 title: "השומרים של רשת החשמל: הגנה מתקדמת על מערכות הספק"
 date: 2026-12-10 22:00:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasat-hashmal-ve-elektronika
 institution: International University of Sarajevo
 model: Gemini
 description: מאמר חשיפה לתחום ההגנה על מערכות הספק — מהו התחום, מה לומדים בקורס EE603, ואיך ממסרים, הגנות מרחק וגלים נעים שומרים על רשת החשמל.

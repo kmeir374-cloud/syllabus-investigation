@@ -3,6 +3,7 @@ layout: post
 title: "יוון העתיקה: איך נולדה הפוליס ומדוע היא עדיין מדברת אלינו"
 date: 2026-12-10 22:00:00 +0200
 section: מדעי הרוח
+domain_path: ruach/historya
 institution: Universidade de Brasília
 model: DeepSeek
 description: חשיפה להיסטוריה של יוון העתיקה דרך הקורס História Antiga 1 — מהמינואים והמיקנים, דרך הפוליס של אתונה וספרטה, ועד מקדוניה והעולם ההלניסטי.

@@ -3,6 +3,7 @@ layout: post
 title: 'בריאות גלובלית ואסונות — כשהעולם כולו הוא חדר המיון'
 date: 2026-12-13 08:00:00 +0200
 section: רפואה ומדעי החיים
+domain_path: refua/briut-olamit
 institution: Karolinska Institute
 model: DeepSeek
 description: 'מסע בעקבות הקורס Global Health and Disaster במכון קרולינסקה — מהו נטל המחלות העולמי, איך אסונות פוגעים בבריאות, ומי נושא באחריות כשמערכת בריאות קורסת'

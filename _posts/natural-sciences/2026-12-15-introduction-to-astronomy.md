@@ -3,6 +3,7 @@ layout: post
 title: "מבוא לאסטרונומיה: מסע מהשמיים שמעלינו אל קצה היקום"
 date: 2026-12-15 08:20:00 +0200
 section: מדעי הטבע
+domain_path: teva/astronomya-ve-astrofizika
 institution: University of Cape Town
 model: Grok
 description: "מבוא נגיש לאסטרונומיה דרך הקורס AST1000S באוניברסיטת קייפטאון — מהכיפה השמימית ומערכת השמש, דרך חיי הכוכבים והגלקסיות, ועד לקוסמולוגיה ולשאלת החיים ביקום."

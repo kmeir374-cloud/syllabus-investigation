@@ -3,6 +3,7 @@ layout: post
 title: "הנדסת רקמות חיונית: איך בונים מחדש רקמות ואיברים"
 date: 2026-12-16 08:25:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasa-bio-refuit
 institution: University of Oslo
 model: Gemini
 description: "מהסילבוס של BKO4110 באוניברסיטת אוסלו: מסע אל עולם הנדסת הרקמות — מתרביות תאים ופיגומים ועד איבר-על-שבב ורפואה רגנרטיבית"

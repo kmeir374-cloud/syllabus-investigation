@@ -3,6 +3,7 @@ layout: post
 title: ביוכימיה – הכימיה של החיים
 date: 2026-12-16 08:35:00 +0200
 section: מדעי הטבע
+domain_path: hayim/biokhimya
 institution: Indian Institute of Technology Kharagpur
 model: DeepSeek
 description: מסע בעקבות המולקולות שמרכיבות את החיים, מחומצות אמינו וחלבונים ועד אנזימים, ממברנות ואנרגיה תאית, על פי קורס הביוכימיה של IIT Kharagpur

@@ -3,6 +3,7 @@ layout: post
 title: "פוליטיקה עכשווית של הגירה: מסע אל תוך השאלות שמעצבות את העולם"
 date: 2026-12-14 08:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/limudei-hagira-ve-tfutzot
 institution: University of Nicosia
 model: Gemini
 description: מאמר מקיף על פוליטיקה עכשווית של הגירה בעקבות סילבוס הקורס של אוניברסיטת ניקוסיה, מהתיאוריות המרכזיות ועד לאתגרי ההווה והעתיד.

@@ -3,6 +3,7 @@ layout: post
 title: "פוליטיקה של אוטוריטריות"
 date: 2026-12-15 17:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/mada-hamedina
 institution: University College Dublin
 model: Claude
 description: מבט נגיש על הפוליטיקה של משטרים לא-דמוקרטיים, דרך הסילבוס של קורס באוניברסיטת דבלין.

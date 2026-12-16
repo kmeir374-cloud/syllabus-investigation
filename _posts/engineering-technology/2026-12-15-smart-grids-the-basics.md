@@ -3,6 +3,7 @@ layout: post
 title: "רשתות חכמות: היסודות"
 date: 2026-12-15 08:10:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasat-hashmal-ve-elektronika
 institution: Delft University of Technology
 model: ChatGPT
 description: "מסע אל תוך רשת החשמל החכמה של העתיד, מהקווים והתחנות ועד לבינה מלאכותית ותכנון מבוסס נתונים"

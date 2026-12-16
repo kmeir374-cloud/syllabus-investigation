@@ -3,6 +3,7 @@ layout: post
 title: "מבוא לאפידמיולוגיה: איך חוקרים מחלות באוכלוסיות"
 date: 2026-12-15 08:35:00 +0200
 section: רפואה ומדעי החיים
+domain_path: refua/epidemiologya
 institution: Queen's University
 model: DeepSeek
 description: "מסע בעקבות הסילבוס של EPID 801 באוניברסיטת קווין — מהי אפידמיולוגיה, איך מודדים מחלה, איך בודקים סיבה ותוצאה, ולמה זה משנה בחיים האמיתיים"

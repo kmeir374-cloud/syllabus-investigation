@@ -3,6 +3,7 @@ layout: post
 title: "מעקב אפידמיולוגי: איך מזהים מגפה לפני שהיא מתפשטת"
 date: 2026-12-12 19:30:00 +0200
 section: רפואה ומדעי החיים
+domain_path: refua/epidemiologya
 institution: Palau Community College
 model: Claude
 description: "מסע בעקבות סילבוס הקורס CPH262 במכללת הקהילה של פלאו — איך אוספים נתוני בריאות, מנתחים אותם, ומזהים התפרצות לפני שהיא הופכת למגפה"

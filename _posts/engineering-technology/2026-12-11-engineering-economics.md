@@ -3,6 +3,7 @@ layout: post
 title: "הכסף שמאחורי הבטון והפלדה: מסע אל עולם הכלכלה ההנדסית"
 date: 2026-12-11 08:00:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasat-ezrahit
 institution: Addis Ababa University
 model: Gemini
 description: "הצצה אל קורס הכלכלה ההנדסית (CEng5211) באוניברסיטת אדיס אבבה: איך מהנדסים אזרחיים וסביבתיים מתרגמים שיקולי זמן, ריבית, פחת ותועלת להחלטות השקעה בפרויקטים מורכבים."

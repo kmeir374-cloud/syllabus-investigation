@@ -3,6 +3,7 @@ layout: post
 title: "אריסטו — מסע אל לב הפילוסופיה"
 date: 2026-12-15 08:25:00 +0200
 section: מדעי הרוח
+domain_path: ruach/filosofya
 institution: University of Edinburgh
 model: Gemini
 description: "מסע בעקבות אריסטו — מהביקורת על אפלטון, דרך הקטגוריות וההיגיון, ועד הפיזיקה, המטאפיזיקה והמניע הראשון"

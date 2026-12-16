@@ -3,6 +3,7 @@ layout: post
 title: 'חשבון אינפיניטסימלי 2: מאינטגרל אחד לעולם של כמה משתנים'
 date: 2026-12-13 08:00:00 +0200
 section: מדעי הטבע
+domain_path: formalim/matematika
 institution: University of Namibia
 model: Gemini
 description: 'מסע מחשבון של משתנה אחד לחשבון בכמה משתנים: אינטגרציה, נגזרות חלקיות, פיתוח טיילור ואינטגרלים כפולים ומשולשים'

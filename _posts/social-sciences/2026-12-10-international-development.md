@@ -3,6 +3,7 @@ layout: post
 title: "פיתוח בינלאומי: איך מדינות מתפתחות ומה מניע את השינוי"
 date: 2026-12-10 22:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/limudei-pituah
 institution: Université Abou Bekr Belkaid, Tlemcen
 model: ChatGPT
 description: "מבט רחב על פיתוח בינלאומי: מתיאוריות על צמיחה ותלות, דרך תפקיד המדינה והארגונים הבינלאומיים, ועד עוני, אי־שוויון, מגדר, סביבה, סכסוכים וזכויות אדם."

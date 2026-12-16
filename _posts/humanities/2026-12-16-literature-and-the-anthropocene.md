@@ -3,6 +3,7 @@ layout: post
 title: "ספרות והאנתרופוקן: כשהטבע כותב את הסיפור מחדש"
 date: 2026-12-16 08:30:00 +0200
 section: מדעי הרוח
+domain_path: ruach/sifrut
 institution: Vilnius University
 model: Claude
 description: "מה קורה לספרות כשהאדם הופך לכוח גיאולוגי, ואיך קורס בווילנה מלמד לקרוא את משבר האקלים דרך סיפורים"

@@ -3,6 +3,7 @@ layout: post
 title: "ההיסטוריה והפילוסופיה של התפתחות הילד בגיל הרך: מסע בעקבות סילבוס אחד"
 date: 2026-12-10 23:30:00 +0200
 section: מדעי הרוח
+domain_path: hinukh/hinukh-legil-harakh
 institution: University of the West Indies Global Campus
 model: ChatGPT
 description: "חשיפה לתחום החינוך לגיל הרך דרך הקורס ECFS 1001 של אוניברסיטת איי הודו המערבית, מההיסטוריה והחלוצים ועד המשחק, ההתבוננות והפילוסופיה האישית"

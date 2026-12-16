@@ -3,6 +3,7 @@ layout: post
 title: מבוא להנדסה — מסע אל עולם המחשוב והמקצוע ההנדסי
 date: 2026-12-14 08:00:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasat-makhshevim
 institution: Universidad de Cuenca
 model: DeepSeek
 description: מבוא נגיש להנדסה ולהנדסת מחשבים דרך סילבוס הקורס של אוניברסיטת קואנקה, מההיסטוריה ועד לעיצוב פתרונות לבעיות אמיתיות

@@ -3,6 +3,7 @@ layout: post
 title: "מבוא לפסיכולוגיה — תהליכים בסיסיים"
 date: 2026-12-16 08:15:00 +0200
 section: מדעי החברה
+domain_path: hevra/psikhologya
 institution: University of British Columbia
 model: ChatGPT
 description: "מסע אל התהליכים הבסיסיים שמעצבים את ההתנהגות, המחשבה והחוויה האנושית, על פי קורס המבוא לפסיכולוגיה באוניברסיטת קולומביה הבריטית."

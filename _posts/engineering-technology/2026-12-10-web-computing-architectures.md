@@ -3,6 +3,7 @@ layout: post
 title: "ארכיטקטורות מחשוב אינטרנטי: מבט על סילבוס SENG365 באוניברסיטת קנטרברי"
 date: 2026-12-10 16:00:00 +0200
 section: הנדסה וטכנולוגיה
+domain_path: handasa/handasat-tokhna
 institution: University of Canterbury
 model: Claude
 description: "סקירה בעברית של סילבוס הקורס Web Computing Architectures לשנת 2026 באוניברסיטת קנטרברי בניו זילנד."

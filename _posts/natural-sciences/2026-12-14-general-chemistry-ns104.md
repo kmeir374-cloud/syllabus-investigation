@@ -3,6 +3,7 @@ layout: post
 title: "כימיה כללית באוניברסיטה הבין-לאומית של סרייבו"
 date: 2026-12-14 08:00:00 +0200
 section: מדעי הטבע
+domain_path: teva/kimya
 institution: International University of Sarajevo
 model: ChatGPT
 description: "מסע בעברית בעקבות סילבוס כימיה כללית בסרייבו מהמדידה ועד המטבוליזם"

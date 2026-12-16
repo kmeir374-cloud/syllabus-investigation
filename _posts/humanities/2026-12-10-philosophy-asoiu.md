@@ -3,6 +3,7 @@ layout: post
 title: "סילבוס פילוסופיה — אוניברסיטת אזרבייג'ן לנפט ולתעשייה"
 date: 2026-12-10 14:00:00 +0200
 section: "מדעי הרוח"
+domain_path: ruach/filosofya
 institution: "Azerbaijan State University of Oil and Industry"
 model: ChatGPT
 description: "היכרות עם סילבוס רשמי לקורס פילוסופיה, הכולל מטרות, תוצאות למידה, תוכנית נושאים שבועית ושיטות הערכה."

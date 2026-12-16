@@ -3,6 +3,7 @@ layout: post
 title: "מבנה החומר — מסע אל תוך האטום"
 date: 2026-12-11 08:00:00 +0200
 section: מדעי הטבע
+domain_path: teva/fizika
 institution: Université Abou Bekr Belkaid, Tlemcen
 model: Grok
 description: "מסע נגיש ומעמיק אל תוך האטום, מהמצבים של החומר ועד לקשרים הכימיים, בעקבות קורס מבנה החומר באוניברסיטת אבו בכר בלקאיד בתלמסאן"

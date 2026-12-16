@@ -3,6 +3,7 @@ layout: post
 title: "היסטוריה של אמריקה: מהפכות, אומות ומאבקים על זהות ביבשת אחת"
 date: 2026-12-14 08:00:00 +0200
 section: מדעי הרוח
+domain_path: ruach/historya
 institution: Universidade de Brasília
 model: Grok
 description: מסע בעקבות קורס ההיסטוריה של אמריקה באוניברסיטת ברזיליה, ממרידות המאה ה־18 ועד מהפכות, פופוליזם והגירה במאה ה־21.

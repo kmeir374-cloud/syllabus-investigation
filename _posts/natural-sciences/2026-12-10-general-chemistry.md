@@ -3,6 +3,7 @@ layout: post
 title: "כימיה כללית: מבט על סילבוס מאוניברסיטת מרכז אסיה האמריקאית"
 date: 2026-12-10 16:00:00 +0200
 section: מדעי הטבע
+domain_path: teva/kimya
 institution: American University of Central Asia
 model: Gemini
 description: הצגה בעברית של סילבוס הקורס כימיה כללית באוניברסיטה האמריקאית של מרכז אסיה בקירגיזסטן.

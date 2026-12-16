@@ -3,6 +3,7 @@ layout: post
 title: מבוא למשפטים באוניברסיטת אפוקה
 date: 2026-12-10 16:00:00 +0200
 section: מדעי החברה
+domain_path: hevra/mishpatim
 institution: Epoka University
 model: Grok
 description: סקירה מפורטת של קורס המבוא למשפטים באוניברסיטת אפוקה שבאלבניה.

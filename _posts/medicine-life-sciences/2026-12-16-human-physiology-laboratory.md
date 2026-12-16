@@ -3,6 +3,7 @@ layout: post
 title: "למדוד את הגוף החי: מסע במעבדת הפיזיולוגיה האנושית"
 date: 2026-12-16 07:59:00 +0200
 section: רפואה ומדעי החיים
+domain_path: hayim/fizyologya
 institution: University of British Columbia
 model: Claude
 description: "כתבה על מעבדת הפיזיולוגיה האנושית CAPS 303 באוניברסיטת בריטיש קולומביה, על הדרך שבה מודדים את הגוף החי, מנתחים נתונים ובונים שאלת מחקר."
