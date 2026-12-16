@@ -223,3 +223,52 @@ a:hover, a:focus-visible { color: darken($amber, 12%); }
   .section-nav { gap: .25rem; }
   .section-nav a { padding: .3rem .45rem; font-size: .82rem; }
 }
+
+/* Wikipedia link previews */
+.wiki-preview {
+  position: fixed;
+  z-index: 1000;
+  width: min(340px, calc(100vw - 16px));
+  background: #fff;
+  border: 1px solid $line;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba($indigo, .18);
+  padding: .9rem 1rem;
+  font-size: .92rem;
+  line-height: 1.6;
+  color: $ink;
+  text-align: right;
+}
+.wiki-preview[hidden] { display: none; }
+.wiki-preview-title {
+  margin: 0 0 .3rem;
+  padding-inline-end: 1.4rem;
+  font-size: 1.05rem;
+  color: $indigo;
+}
+.wiki-preview-thumb {
+  float: left;
+  width: 72px;
+  height: auto;
+  margin: .1rem 0 .5rem .75rem;
+  border-radius: 6px;
+}
+.wiki-preview-extract { margin: 0; }
+.wiki-preview-loading { color: $muted; }
+.wiki-preview-open { display: inline-block; margin-top: .55rem; font-weight: 650; }
+.wiki-preview-close {
+  position: absolute;
+  top: .25rem;
+  inset-inline-end: .5rem;
+  border: 0;
+  background: none;
+  color: $muted;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: .2rem .35rem;
+}
+.wiki-preview-close:hover, .wiki-preview-close:focus-visible { color: $indigo; }
+@media (max-width: 520px) {
+  .wiki-preview { font-size: .88rem; padding: .8rem .9rem; }
+}
