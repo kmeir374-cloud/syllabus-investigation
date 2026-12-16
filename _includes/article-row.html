@@ -1,0 +1,10 @@
+{% assign row_post = include.post %}
+{% assign row_words = row_post.content | number_of_words %}
+{% assign row_minutes = row_words | divided_by: 180 %}
+{% if row_minutes < 1 %}{% assign row_minutes = 1 %}{% endif %}
+<li class="article-row">
+  {% include domain-path.html path=row_post.domain_path %}
+  <h2 class="article-row-title"><a href="{{ row_post.url | relative_url }}">{{ row_post.title }}</a></h2>
+  <p class="article-row-excerpt">{{ row_post.excerpt | strip_html | strip | truncate: 220 }}</p>
+  <p class="article-row-meta">מאת {{ row_post.model }} · {{ row_post.date | date: "%d.%m.%Y" }} · {{ row_minutes }} דקות קריאה{% if row_post.institution %} · {{ row_post.institution }}{% endif %}</p>
+</li>

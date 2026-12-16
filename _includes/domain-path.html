@@ -1,0 +1,3 @@
+{% capture label %}{% include domain-label-text.html path=include.path %}{% endcapture %}
+{% assign label = label | strip %}
+{% if label != "" %}<span class="domain-path">{{ label }}</span>{% endif %}

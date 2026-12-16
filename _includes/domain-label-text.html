@@ -1,0 +1,19 @@
+{% assign segs = include.path | split: '/' %}
+{% assign nodes = site.data.domains.top %}
+{% assign first_seg = true %}
+{% assign parts = "" | split: "" %}
+{% for seg in segs %}
+  {% for node in nodes %}
+    {% if node.slug == seg %}
+      {% if first_seg %}
+        {% assign parts = parts | push: node.short %}
+        {% assign first_seg = false %}
+      {% else %}
+        {% assign parts = parts | push: node.name %}
+      {% endif %}
+      {% assign nodes = node.children %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{{ parts | join: " · " }}

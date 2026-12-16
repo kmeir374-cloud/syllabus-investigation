@@ -4,29 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/favicon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   {% seo %}
 </head>
-<body>
+{% assign current_domain = nil %}
+{% if page.domain %}{% assign current_domain = page.domain %}{% endif %}
+{% if page.domain_path %}{% assign current_domain = page.domain_path | split: '/' | first %}{% endif %}
+<body{% if page.domain %} data-domain-page="true"{% endif %}>
   <header class="site-header">
-    <a class="site-logo-link" href="{{ '/' | relative_url }}" aria-label="חקירת הסילבוסים">
-      <img class="site-logo" src="{{ '/assets/images/logo.jpg' | relative_url }}" alt="חקירת הסילבוסים">
-    </a>
+    <a class="site-brand" href="{{ '/' | relative_url }}">SYLLAS</a>
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>בית</a>
+      <button type="button" id="domains-toggle" aria-expanded="false" aria-controls="domains-bar"{% if current_domain %} class="active"{% endif %}>תחומים</button>
+      <a href="{{ '/feed/' | relative_url }}"{% if page.url == '/feed/' %} class="active" aria-current="page"{% endif %}>פיד</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>אודות</a>
+    </nav>
+    <div class="domains-bar" id="domains-bar" hidden>
+      {% for d in site.data.domains.top %}<a href="{{ '/domains/' | append: d.slug | append: '/' | relative_url }}" class="domain-link{% if d.slug == current_domain %} active{% endif %}"{% if d.slug == current_domain %} aria-current="page"{% endif %}>{{ d.short }}</a>{% unless forloop.last %}<span class="domain-sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+    </div>
   </header>
-  <nav class="section-nav" aria-label="ניווט ראשי">
-    <a class="nav-home{% if page.url == '/' %} active{% endif %}" href="{{ '/' | relative_url }}">בית</a>
-    <a class="nav-humanities{% if page.section == 'מדעי הרוח' %} active{% endif %}" href="{{ '/humanities/' | relative_url }}">מדעי הרוח</a>
-    <a class="nav-social{% if page.section == 'מדעי החברה' %} active{% endif %}" href="{{ '/social-sciences/' | relative_url }}">מדעי החברה</a>
-    <a class="nav-natural{% if page.section == 'מדעי הטבע' %} active{% endif %}" href="{{ '/natural-sciences/' | relative_url }}">מדעי הטבע</a>
-    <a class="nav-engineering{% if page.section == 'הנדסה וטכנולוגיה' %} active{% endif %}" href="{{ '/engineering-technology/' | relative_url }}">הנדסה וטכנולוגיה</a>
-    <a class="nav-medicine{% if page.section == 'רפואה ומדעי החיים' %} active{% endif %}" href="{{ '/medicine-life-sciences/' | relative_url }}">רפואה ומדעי החיים</a>
-    <a class="nav-institutions{% if page.section == 'מוסדות' %} active{% endif %}" href="{{ '/institutions/' | relative_url }}">מוסדות</a>
-  </nav>
   <main>
     {{ content }}
   </main>
   <footer class="site-footer">{{ site.title }}</footer>
   <script src="{{ '/assets/js/wiki-preview.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/domains-bar.js' | relative_url }}" defer></script>
 </body>
 </html>

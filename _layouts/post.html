@@ -1,24 +1,45 @@
 ---
 layout: default
 ---
+{% assign words = content | number_of_words %}
+{% assign minutes = words | divided_by: 180 %}
+{% if minutes < 1 %}{% assign minutes = 1 %}{% endif %}
 <article>
   <header class="article-header">
-    {% assign page_icon = site.data.section_icons[page.section] %}
-    {% if page.institution and page_icon == nil %}
-      {% assign page_icon = site.data.section_icons["מוסדות"] %}
+    {% include domain-path.html path=page.domain_path %}
+    <h1 class="article-title">{{ page.title }}</h1>
+    <p class="post-meta">מאת {{ page.model }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time> · {{ minutes }} דקות קריאה</p>
+    {% if page.course or page.institution %}
+    <p class="course-line">{% if page.course %}<span class="course-name">{{ page.course }}</span>{% endif %}{% if page.course and page.institution %}<span class="course-sep" aria-hidden="true"> · </span>{% endif %}{% if page.institution %}{% assign wiki_title = site.data.institution_wiki[page.institution] %}{% if wiki_title %}<a class="institution-link" href="https://he.wikipedia.org/wiki/{{ wiki_title | url_encode }}">{{ page.institution }}</a>{% else %}<span class="institution-name">{{ page.institution }}</span>{% endif %}{% endif %}</p>
     {% endif %}
-    <h1 class="heading-with-icon article-title">
-      {% if page_icon %}<img class="section-icon" src="{{ page_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
-      {{ page.title }}
-    </h1>
-    <p class="article-section-label">תחום: {% if page.section %}{{ page.section }}{% elsif page.institution %}מוסדות{% endif %}</p>
-    <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
-      {% if page.institution %} · {{ page.institution }}{% endif %}
-    </p>
-    <p class="author-line">המאמר נכתב על ידי: {{ page.model }}</p>
+    <details class="toc">
+      <summary>תוכן העניינים</summary>
+      <ul class="toc-list"></ul>
+    </details>
   </header>
   <div class="post-content">
     {{ content }}
   </div>
+  {% if page.domain_path %}
+  {% assign top = page.domain_path | split: '/' | first %}
+  {% assign related = "" | split: "" %}
+  {% for p in site.posts %}
+    {% if p.url != page.url and p.domain_path %}
+      {% assign ptop = p.domain_path | split: '/' | first %}
+      {% if ptop == top %}{% assign related = related | push: p %}{% endif %}
+    {% endif %}
+  {% endfor %}
+  {% assign related = related | slice: 0, 3 %}
+  {% if related.size > 0 %}
+  <section class="related-articles">
+    <h2>כתבות נוספות באותו תחום</h2>
+    <ul class="article-rows">
+      {% for post in related %}
+        {% include article-row.html post=post %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% endif %}
 </article>
+<script src="{{ '/assets/js/toc.js' | relative_url }}" defer></script>

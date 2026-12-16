@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<section class="domain-page">
+  <h1 class="visually-hidden">{{ page.title }}</h1>
+  {% assign domain_posts = "" | split: "" %}
+  {% for p in site.posts %}
+    {% if p.domain_path %}
+      {% assign ptop = p.domain_path | split: '/' | first %}
+      {% if ptop == page.domain %}
+        {% assign domain_posts = domain_posts | push: p %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if domain_posts.size > 0 %}
+  <ul class="article-rows">
+    {% for post in domain_posts %}
+      {% include article-row.html post=post %}
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-section">עדיין לא פורסמו מאמרים בתחום זה.</p>
+  {% endif %}
+</section>

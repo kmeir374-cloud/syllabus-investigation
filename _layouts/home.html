@@ -1,30 +1,17 @@
 ---
 layout: default
 ---
-{% assign humanities_latest = site.posts | where: "section", "מדעי הרוח" | sort: "date" | reverse | slice: 0, 1 %}
-{% assign social_latest = site.posts | where: "section", "מדעי החברה" | sort: "date" | reverse | slice: 0, 1 %}
-{% assign natural_latest = site.posts | where: "section", "מדעי הטבע" | sort: "date" | reverse | slice: 0, 1 %}
-{% assign engineering_latest = site.posts | where: "section", "הנדסה וטכנולוגיה" | sort: "date" | reverse | slice: 0, 1 %}
-{% assign medicine_latest = site.posts | where: "section", "רפואה ומדעי החיים" | sort: "date" | reverse | slice: 0, 1 %}
-{% assign recent_posts = humanities_latest | concat: social_latest | concat: natural_latest | concat: engineering_latest | concat: medicine_latest %}
-{% if recent_posts.size > 0 %}
-<section class="latest-section">
-  <h1>מאמרים אחרונים</h1>
-  <ul class="post-list">
-    {% for post in recent_posts %}
-      {% assign post_icon = site.data.section_icons[post.section] %}
-      {% if post.institution and post_icon == nil %}
-        {% assign post_icon = site.data.section_icons["מוסדות"] %}
-      {% endif %}
-    <li>
-      <div class="heading-with-icon">
-        {% if post_icon %}<img class="section-icon" src="{{ post_icon | relative_url }}" alt="" width="36" height="36">{% endif %}
-        <a class="post-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      </div>
-      {% if post.section %}<span class="list-section-label">תחום: {{ post.section }}</span>{% endif %}
-      <span class="post-excerpt">{{ post.excerpt | strip_html | strip | truncate: 180 }}</span>
-    </li>
+{% assign articles = "" | split: "" %}
+{% for p in site.posts %}
+  {% unless p.section == "מוסדות" %}
+    {% assign articles = articles | push: p %}
+  {% endunless %}
+{% endfor %}
+{% assign latest = articles | slice: 0, site.home_latest_count %}
+<section class="home-latest">
+  <ul class="article-rows">
+    {% for post in latest %}
+      {% include article-row.html post=post %}
     {% endfor %}
   </ul>
 </section>
-{% endif %}
