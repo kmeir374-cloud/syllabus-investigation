@@ -228,6 +228,11 @@ a:hover, a:focus-visible { color: $amber-dark; }
   color: $muted;
 }
 
+/* Bidi isolation: numbers and Latin text in a meta line must not
+   reorder across the separators (e.g. the reading-time number
+   jumping next to "מאת"). */
+.meta-item { unicode-bidi: isolate; }
+
 /* Article page */
 .article-header { margin-bottom: 1.5rem; }
 
