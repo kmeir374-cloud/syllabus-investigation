@@ -1,0 +1,32 @@
+---
+permalink: /feed.json
+---
+{% assign articles = "" | split: "" %}
+{% for p in site.posts %}
+  {% unless p.section == "מוסדות" %}
+    {% assign articles = articles | push: p %}
+  {% endunless %}
+{% endfor %}
+{
+  "count": {{ articles.size }},
+  "articles": [
+    {% for post in articles %}
+    {% assign words = post.content | number_of_words %}
+    {% assign minutes = words | divided_by: 180 %}
+    {% if minutes < 1 %}{% assign minutes = 1 %}{% endif %}
+    {% capture label %}{% include domain-label-text.html path=post.domain_path %}{% endcapture %}
+    {
+      "title": {{ post.title | jsonify }},
+      "url": {{ post.url | relative_url | jsonify }},
+      "date": {{ post.date | date_to_xmlschema | jsonify }},
+      "domain_path": {{ post.domain_path | jsonify }},
+      "domain_label": {{ label | strip | jsonify }},
+      "institution": {{ post.institution | jsonify }},
+      "model": {{ post.model | jsonify }},
+      "description": {{ post.description | jsonify }},
+      "excerpt": {{ post.excerpt | strip_html | strip | truncate: 220 | jsonify }},
+      "reading_minutes": {{ minutes }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
