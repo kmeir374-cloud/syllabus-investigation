@@ -9,6 +9,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 permalink: /:year/:month/:day/:title/
 excerpt_separator: "<!--more-->"
 markdown: kramdown
