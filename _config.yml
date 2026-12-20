@@ -3,8 +3,7 @@ description: "חקירת מאגר הסילבוסים העולמי"
 lang: he
 locale: he_IL
 timezone: Asia/Jerusalem
-url: https://kmeir374-cloud.github.io
-baseurl: /syllabus-investigation
+url: https://syllas.cc.cd
 theme: minima
 plugins:
   - jekyll-feed
