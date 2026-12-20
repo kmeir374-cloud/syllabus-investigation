@@ -1,9 +1,21 @@
 ---
 layout: default
 ---
+{% assign articles = "" | split: "" %}
+{% for p in site.posts %}
+  {% unless p.section == "מוסדות" %}
+    {% assign articles = articles | push: p %}
+  {% endunless %}
+{% endfor %}
+{% assign latest = articles | slice: 0, 10 %}
 <div class="feed-page">
-  <ul class="article-rows" id="feed-list" data-feed-url="{{ '/feed.json' | relative_url }}"></ul>
-  <p class="feed-status" id="feed-status">טוען כתבות…</p>
+  <h1 class="visually-hidden">SYLLAS — ידע אקדמי דרך סילבוסים אמיתיים</h1>
+  <ul class="article-rows" id="feed-list" data-feed-url="{{ '/feed.json' | relative_url }}" data-static-count="{{ latest.size }}">
+    {% for post in latest %}
+      {% include article-row.html post=post %}
+    {% endfor %}
+  </ul>
+  <p class="feed-status" id="feed-status" hidden>טוען כתבות…</p>
   <div class="feed-sentinel" id="feed-sentinel" aria-hidden="true"></div>
 </div>
 <script src="{{ '/assets/js/feed.js' | relative_url }}" defer></script>
