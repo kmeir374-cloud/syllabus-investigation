@@ -10,6 +10,12 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
+logo: /assets/og-image.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-image.png
 permalink: /:year/:month/:day/:title/
 excerpt_separator: "<!--more-->"
 markdown: kramdown
