@@ -10,6 +10,12 @@
   <link rel="apple-touch-icon" href="{{ '/assets/favicon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   {% seo %}
+  {% feed_meta %}
+  {% if page.layout == 'post' %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"he","datePublished":{{ page.date | date_to_xmlschema | jsonify }},"image":{{ '/assets/og-image.png' | absolute_url | jsonify }},"author":{"@type":"Person","name":{{ page.model | jsonify }}},"publisher":{"@type":"Organization","name":"SYLLAS","url":"https://syllas.cc.cd","logo":{"@type":"ImageObject","url":{{ '/assets/og-image.png' | absolute_url | jsonify }}}},"mainEntityOfPage":{{ page.url | absolute_url | jsonify }}{% if page.syllabus_url %},"isBasedOn":{{ page.syllabus_url | jsonify }}{% endif %}{% if page.course %},"about":{"@type":"Course","name":{{ page.course | jsonify }}{% if page.institution %},"provider":{"@type":"CollegeOrUniversity","name":{{ page.institution | jsonify }}}{% endif %}}{% endif %}}
+  </script>
+  {% endif %}
 </head>
 {% assign current_domain = nil %}
 {% if page.domain %}{% assign current_domain = page.domain %}{% endif %}
