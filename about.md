@@ -22,7 +22,6 @@ permalink: /about/
   <p>להקיף את הידע האקדמי כולו — תחום אחרי תחום, סילבוס אחרי סילבוס — ולעשות אותו נגיש לכל מי שסקרן, בעברית.</p>
   <ul class="about-stats">
     <li><strong>{{ art_count }}</strong> כתבות</li>
-    <li><strong>{{ inst_count }}</strong> פרופילי מוסדות</li>
     <li><strong>11</strong> תחומי־על</li>
     <li><strong>{{ total_domains }}</strong> תחומים</li>
   </ul>
