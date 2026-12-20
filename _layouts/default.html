@@ -21,7 +21,6 @@
     <nav class="main-nav" aria-label="ניווט ראשי">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>בית</a>
       <button type="button" id="domains-toggle" aria-expanded="false" aria-controls="domains-bar"{% if current_domain %} class="active"{% endif %}>תחומים</button>
-      <a href="{{ '/feed/' | relative_url }}"{% if page.url == '/feed/' %} class="active" aria-current="page"{% endif %}>פיד</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>אודות</a>
     </nav>
     <div class="domains-bar" id="domains-bar" hidden>
