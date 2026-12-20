@@ -1,5 +1,6 @@
-/* Feed page: loads feed.json and renders articles in batches of 6,
-   appending more as the reader approaches the bottom of the list. */
+/* Home feed: the 10 newest articles are embedded in the HTML at build
+   time (for crawlers and instant paint); feed.json supplies the rest,
+   appended in batches of 6 as the reader approaches the bottom. */
 (function () {
   'use strict';
 
@@ -10,7 +11,8 @@
   var sentinel = document.getElementById('feed-sentinel');
   var feedUrl = list.getAttribute('data-feed-url');
   var articles = [];
-  var shown = 0;
+  var staticCount = parseInt(list.getAttribute('data-static-count') || '0', 10) || 0;
+  var shown = staticCount;
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -69,10 +71,12 @@
     articles = data.articles || [];
     if (!articles.length) {
       if (sentinel) sentinel.remove();
-      if (status) status.textContent = 'עדיין לא פורסמו כתבות.';
+      if (status && !staticCount) { status.hidden = false; status.textContent = 'עדיין לא פורסמו כתבות.'; }
       return;
     }
-    renderBatch();
+    if (shown > articles.length) shown = articles.length;
+    if (!staticCount) renderBatch();
+    else if (shown >= articles.length) finish();
     if (shown < articles.length && sentinel && 'IntersectionObserver' in window) {
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
@@ -83,6 +87,6 @@
     }
   }).catch(function () {
     if (sentinel) sentinel.remove();
-    if (status) status.textContent = 'לא הצלחנו לטעון את הפיד. נסו לרענן את הדף.';
+    if (status && !staticCount) { status.hidden = false; status.textContent = 'לא הצלחנו לטעון את הפיד. נסו לרענן את הדף.'; }
   });
 })();
