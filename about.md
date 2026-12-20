@@ -2,6 +2,7 @@
 layout: default
 title: אודות
 permalink: /about/
+description: "אודות SYLLAS — מיזם עברי שממפה את הידע האקדמי בעולם דרך סילבוסים אמיתיים, בכל התחומים, המדינות והמוסדות."
 ---
 {% assign inst_count = site.posts | where: "section", "מוסדות" | size %}
 {% assign art_count = site.posts.size | minus: inst_count %}
