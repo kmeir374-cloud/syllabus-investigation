@@ -1,0 +1,22 @@
+# SYLLAS
+
+> SYLLAS מנגישה את הידע האקדמי בעולם בעברית, דרך סילבוסים אמיתיים של קורסים באוניברסיטאות ברחבי העולם. כל כתבה מוקדשת לקורס אחד, תחום אחד ומדינה אחת, נכתבת על ידי מודל בינה מלאכותית שמצוין בכתבה, ומקשרת לסילבוס המקורי.
+
+## דפים מרכזיים
+- [דף הבית](https://syllas.cc.cd/): הכתבות החדשות ביותר
+- [אודות](https://syllas.cc.cd/about/): החזון, השיטה והשקיפות
+- [מפת אתר](https://syllas.cc.cd/sitemap.xml)
+- [פיד Atom](https://syllas.cc.cd/feed.xml)
+
+## תחומים
+- [מדעים פורמליים](https://syllas.cc.cd/domains/formalim/)
+- [מדעי הטבע והיקום](https://syllas.cc.cd/domains/teva/)
+- [מדעי החיים](https://syllas.cc.cd/domains/hayim/)
+- [רפואה ובריאות](https://syllas.cc.cd/domains/refua/)
+- [הנדסה וטכנולוגיה](https://syllas.cc.cd/domains/handasa/)
+- [חקלאות וסביבה](https://syllas.cc.cd/domains/haklaut/)
+- [מדעי החברה](https://syllas.cc.cd/domains/hevra/)
+- [מדעי הרוח](https://syllas.cc.cd/domains/ruach/)
+- [אמנויות](https://syllas.cc.cd/domains/omanut/)
+- [חינוך](https://syllas.cc.cd/domains/hinukh/)
+- [בינתחומי](https://syllas.cc.cd/domains/bein-thumi/)
