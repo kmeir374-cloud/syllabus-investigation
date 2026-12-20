@@ -12,7 +12,6 @@ plugins:
 permalink: /:year/:month/:day/:title/
 excerpt_separator: "<!--more-->"
 markdown: kramdown
-home_latest_count: 5
 
 # Section navigation and archive pages are published from main.
 
