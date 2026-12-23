@@ -4,7 +4,7 @@ title: "מדעי החומרים: מהאטום למסך, לטרנספורמטור
 date: 2026-12-23 05:36:00 +0200
 domain_path: teva/mday-hkhvmrym
 institution: "אוניברסיטת בואה"
-course: "PHY662 - Material Science"
+course: "מדעי החומרים (Material Science)"
 place: "בואה, קמרון"
 syllabus_url: "https://fs.ubuea2.cm/index.php/academics/courses/841-"
 model: Kimi
